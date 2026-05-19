@@ -1,0 +1,28 @@
+{# djlint:off H021 #}
+{% extends "emails/base.html" %}
+
+{% load i18n %}
+
+{% block content %}
+  <tr>
+    <td style="padding: 30px 0;">{% translate "Your access to the Portal de Repasse is now available!" %}</td>
+  </tr>
+  <tr>
+    <td style="padding-bottom: 30px;">
+      {% translate "Click on the button below to log in and take advantage of all the resources available to you." %}
+    </td>
+  </tr>
+  <tr>
+    <td style="text-align: center;">
+      <a href="{{ frontend_url }}">
+        <button>{% translate "Access portal" %}</button>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td style="padding: 30px 0;">
+      {% translate "If you can't click on the button above, copy and paste the following URL into your browser" %}
+      <a href="{{ frontend_url }}">{{ frontend_url }}</a>
+    </td>
+  </tr>
+{% endblock content %}

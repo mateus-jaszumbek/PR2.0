@@ -1,0 +1,27 @@
+import { ICompany } from '@/types/api/companies';
+
+export const MOCK_COMPANY: ICompany = {
+  alternative_phone: null,
+  cnpj: '12.345.678/0001-90',
+  city: 'Gotham City',
+  complement: 'Suite 100',
+  country: 'USA',
+  cpf: null,
+  created_at: '2021-01-01T00:00:00Z',
+  creator: 1,
+  display_name: 'Wayne Enterprises',
+  email: 'waynecorp@mail.com',
+  full_name: 'Wayne Enterprises LLC',
+  id: 1,
+  neighbourhood: 'Downtown',
+  number: '123',
+  logo: null,
+  phone: null,
+  state: 'NY',
+  state_registration: null,
+  street: 'Wayne Tower',
+  subscriptions: [],
+  updated_at: '2021-01-02T00:00:00Z',
+  website_url: null,
+  zipcode: null,
+};

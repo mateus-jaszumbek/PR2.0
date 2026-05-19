@@ -1,0 +1,12 @@
+{% extends 'emails/base.txt' %}
+{% load i18n %}
+
+{% block content %}
+
+{% translate "To check that your Portal de Repasse e-mail belongs to you, access the link below:" %}
+
+{{ frontend_url }}
+
+{% translate "If you have any problems with your account, please don't hesitate to contact our support team." %}
+
+{% endblock content %}

@@ -1,0 +1,12 @@
+{% extends 'emails/base.txt' %}
+{% load i18n %}
+
+{% block content %}
+
+{% translate "Your access to the Portal de Repasse is now available!" %}
+
+{% translate "Access link below to log in and take advantage of all the resources available to you." %}
+
+{{ frontend_url }}
+
+{% endblock content %}

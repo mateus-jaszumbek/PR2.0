@@ -1,0 +1,29 @@
+{# djlint:off H021 #}
+{% extends "emails/base.html" %}
+
+{% load static %}
+{% load i18n %}
+
+{% block company_logo %}
+  {% if company_logo %}
+    <img src="{{ company_logo }}"
+         style="margin: auto;
+                padding: 40px;
+                width: 180px;
+                height: 60px;
+                object-fit: cover"
+         alt="{{ company_name }}" />
+  {% else %}
+    <img src="{% static 'images/emails/logo.png' %}"
+         style="margin: auto;
+                padding: 40px"
+         alt="Portal de Repasse" />
+  {% endif %}
+{% endblock company_logo %}
+{% block content %}
+  <tr>
+    <td style="padding: 30px 0;">{{ email_body }}</td>
+  </tr>
+{% endblock content %}
+{% block signature %}
+{% endblock signature %}

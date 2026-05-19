@@ -1,0 +1,1433 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: i18next-conv\n"
+"mime-version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1)\n"
+"POT-Creation-Date: 2025-09-26T19:04:46.618Z\n"
+"PO-Revision-Date: 2025-09-26T19:04:46.618Z\n"
+
+msgid "Administrador"
+msgstr "Director"
+
+msgid "Usuário"
+msgstr "Usuário"
+
+msgid "Nome/Cargo"
+msgstr "Nombre/Posición"
+
+msgid "Deletar"
+msgstr "Borrar"
+
+msgid "E-mail"
+msgstr "Correo electrónico"
+
+msgid "Convite"
+msgstr "Invitaciones"
+
+msgid "Editar"
+msgstr "Editar"
+
+msgid "CPF"
+msgstr "CPF"
+
+msgid "Telefone"
+msgstr "Teléfono"
+
+msgid "Cadastro"
+msgstr "Inscripción"
+
+msgid "Convidar usuário"
+msgstr "Invitar usuario"
+
+msgid "Convites"
+msgstr "Invitaciones"
+
+msgid "Lista de Usuários"
+msgstr "Lista de Usuarios"
+
+msgid "Ocorreu um erro, tente novamente mais tarde!"
+msgstr "Se ha producido un error, inténtelo de nuevo más tarde!"
+
+msgid "Logo do portal de repasse"
+msgstr "Logo do portal de repasse"
+
+msgid "Logo pequena do portal de repasse"
+msgstr "Logo pequena do portal de repasse"
+
+msgid "Fazer login"
+msgstr "Conectarse"
+
+msgid "Criar uma conta"
+msgstr "Crear una cuenta"
+
+msgid "E-mail ou CPF"
+msgstr "Correo electrónico o CPF"
+
+msgid "Senha"
+msgstr "Contraseña"
+
+msgid "Esqueci minha senha"
+msgstr "He olvidado mi contraseña"
+
+msgid "Entrar"
+msgstr "Entre en"
+
+msgid "Você não está autorizado para fazer esse tipo de atividade."
+msgstr "No está autorizado a realizar este tipo de actividades."
+
+msgid "Configurações"
+msgstr "Configuraciones"
+
+msgid "Usuários"
+msgstr "Usuarios"
+
+msgid "Pessoas"
+msgstr "Personas"
+
+msgid "Plano"
+msgstr "Plan"
+
+msgid "atualizar plano"
+msgstr "actualizar el plan"
+
+msgid "Encontre a configuração que você precisa"
+msgstr "Encuentre la configuración que necesita"
+
+msgid "Configurações mais procuradas"
+msgstr "Configuraciones más populares"
+
+msgid "Perfis de acesso"
+msgstr "Perfiles de acceso"
+
+msgid "Atualizar plano"
+msgstr "Actualizar el plan"
+
+msgid "Pesquisar"
+msgstr "Buscar en"
+
+msgid "Início"
+msgstr "Inicio"
+
+msgid "Cliente"
+msgstr "Cliente"
+
+msgid "Análises"
+msgstr "Análisis"
+
+msgid "Contratos"
+msgstr "Contratos"
+
+msgid "Controle de tarefas"
+msgstr "Control de tareas"
+
+msgid "Arquivos"
+msgstr "Archivos"
+
+msgid "Ajuda"
+msgstr "Ayuda"
+
+msgid "Mínimo 8 dígitos"
+msgstr "Mínimo 8 dígitos"
+
+msgid "Letra maiúscula"
+msgstr "Letra mayúscula"
+
+msgid "Número"
+msgstr "Número"
+
+msgid "Caractere especial"
+msgstr "Carácter especial"
+
+msgid "CNPJ"
+msgstr "CNPJ"
+
+msgid "Razão social"
+msgstr "Razón social"
+
+msgid "Nome fantasia"
+msgstr "Nombre comercial"
+
+msgid "Não possuo CNPJ"
+msgstr "No tengo un CNPJ"
+
+msgid "Criar conta"
+msgstr "Crear una cuenta"
+
+msgid "As senhas não coincidem!"
+msgstr "Las contraseñas no coinciden!"
+
+msgid "Nome completo"
+msgstr "Nombre completo"
+
+msgid "Celular"
+msgstr "Teléfono móvil"
+
+msgid "Endereço de e-mail"
+msgstr "Dirección de correo electrónico"
+
+msgid "Repetir senha"
+msgstr "Repetir contraseña"
+
+msgid "Próximo"
+msgstr "Siguiente"
+
+msgid "Etapa {{step}} de 2"
+msgstr "Paso {{step}} de 2"
+
+msgid "Verificação"
+msgstr "Verificación"
+
+msgid "Voltar para a etapa anterior"
+msgstr "Volver al paso anterior"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Qual o CNPJ da sua empresa?"
+msgstr "¿Cuál es el CNPJ de su empresa?"
+
+msgid "Acessar conta"
+msgstr "Acceder a cuenta"
+
+msgid "A senha deve ter pelo menos 8 caracteres"
+msgstr "La contraseña debe tener al menos 8 caracteres"
+
+msgid "A senha deve ter pelo menos uma letra maiúscula"
+msgstr "La contraseña debe tener al menos una letra mayúscula"
+
+msgid "A senha deve ter pelo menos um número"
+msgstr "La contraseña debe tener al menos un número"
+
+msgid "A senha deve ter pelo menos um caractere especial"
+msgstr "La contraseña debe tener al menos un carácter especial"
+
+msgid "O nome deve ter no máximo 255 caracteres"
+msgstr "El nombre debe tener un máximo de 255 caracteres"
+
+msgid "O nome não pode ser vazio"
+msgstr "El nombre no puede estar vacío"
+
+msgid "O telefone informado é inválido"
+msgstr "El número de teléfono introducido no es válido"
+
+msgid "O CPF informado é inválido"
+msgstr "El CPF introducido no es válido"
+
+msgid "O CNPJ não pode ser vazio"
+msgstr "El CNPJ no puede estar vacío"
+
+msgid "O CNPJ informado é inválido"
+msgstr "El CNPJ introducido no es válido"
+
+msgid "A razão social não pode ser vazia"
+msgstr "La razón social no puede estar vacía"
+
+msgid "O nome fantasia não pode ser vazio"
+msgstr "El nombre comercial no puede estar vacío"
+
+msgid "Editar informações"
+msgstr "Editar información"
+
+msgid "Editar senha"
+msgstr "Editar contraseña"
+
+msgid "Sair"
+msgstr "Salir"
+
+msgid "Meu perfil"
+msgstr "Mi perfil"
+
+msgid "A senha é obrigatória"
+msgstr "La contraseña es obligatoria"
+
+msgid "Deletar convite"
+msgstr "Borrar invitación"
+
+msgid "Editar permissões"
+msgstr "Editar permisos"
+
+msgid "Um circulo rodando na cor azul, representando o carregamento da página"
+msgstr "Un círculo que gira en azul, representando la carga de la página"
+
+msgid "Dados atualizados com sucesso!"
+msgstr "¡Datos actualizados con éxito!"
+
+msgid "Salvar"
+msgstr "Guardar"
+
+msgid "Foto de perfil atualizada com sucesso"
+msgstr "Foto de perfil actualizada con éxito"
+
+msgid "Verificação de celular pendente"
+msgstr "Pendiente de verificación del teléfono móvil"
+
+msgid "Senha alterada com sucesso!"
+msgstr "¡Contraseña cambiada con éxito!"
+
+msgid "Senha atual"
+msgstr "Contraseña actual"
+
+msgid "Nova senha"
+msgstr "Nueva contraseña"
+
+msgid "Repetir nova senha"
+msgstr "Repetir nueva contraseña"
+
+msgid "A senha atual é obrigatória"
+msgstr "La contraseña actual es obligatoria"
+
+msgid "A nova senha é obrigatória"
+msgstr "La nueva contraseña es obligatoria"
+
+msgid "A nova senha não pode ser igual a senha atual"
+msgstr "La nueva contraseña no puede ser la misma que la actual"
+
+msgid "Confirmar senha"
+msgstr "Confirmar contraseña"
+
+msgid ""
+"Se houver uma conta com este e-mail, você receberá um link para redefinir "
+"sua senha."
+msgstr ""
+"Si hay una cuenta con este correo electrónico, recibirá un enlace para "
+"restablecer su contraseña."
+
+msgid "O e-mail não pode ser vazio"
+msgstr "El correo electrónico no puede estar vacío"
+
+msgid "O e-mail informado é inválido"
+msgstr "El correo electrónico proporcionado no es válido"
+
+msgid "Esqueci a senha"
+msgstr "Olvidé mi contraseña"
+
+msgid "Informe seu e-mail cadastrado, para receber o link de redefinição de senha"
+msgstr ""
+"Ingrese su correo electrónico registrado para recibir el enlace de "
+"restablecimiento de contraseña"
+
+msgid "Enviar"
+msgstr "Enviar"
+
+msgid "Redefinir senha"
+msgstr "Restablecer contraseña"
+
+msgid "Perfil de acesso alterado com sucesso!"
+msgstr "¡Perfil de acceso modificado con éxito!"
+
+msgid "Lista de perfis de acesso"
+msgstr "Lista de perfiles de acceso"
+
+msgid "Perfil de acesso"
+msgstr "Perfil de acesso"
+
+msgid "Perfil de acesso criado com sucesso!"
+msgstr "¡Perfil de acceso creado con éxito!"
+
+msgid "Novo perfil de acesso"
+msgstr "Nuevo perfil de acceso"
+
+msgid "usuários"
+msgstr "usuarios"
+
+msgid "Nome"
+msgstr "Nombre"
+
+msgid "Ativos"
+msgstr "Activos"
+
+msgid "Criação"
+msgstr "Creación"
+
+msgid "Adicionar perfil"
+msgstr "Añadir perfil"
+
+msgid "Ainda não há perfis de acesso cadastrados"
+msgstr "Aún no hay perfiles de acceso registrados"
+
+msgid "Convite atualizado com sucesso!"
+msgstr "¡Invitación actualizada con éxito!"
+
+msgid "Tokens de cadastro"
+msgstr "Tokens de registro"
+
+msgid "Pendente"
+msgstr "Pendiente"
+
+msgid "O token de cadastro foi criado com sucesso!"
+msgstr "¡El token de registro se ha creado con éxito!"
+
+msgid "Novo token de cadastro"
+msgstr "Nuevo token de registro"
+
+msgid "Expira em"
+msgstr "Expira en"
+
+msgid "Empresa"
+msgstr "Empresa"
+
+msgid "Envio convite"
+msgstr "Envío de invitación"
+
+msgid "Validade plano"
+msgstr "Validez del plan"
+
+msgid "Validade link"
+msgstr "Validez del enlace"
+
+msgid "Criação empresa"
+msgstr "Creación de empresa"
+
+msgid "CNPJ/CPF"
+msgstr "CNPJ/CPF"
+
+msgid "Último acesso"
+msgstr "Último acceso"
+
+msgid "Você não tem permissão para acessar essa página."
+msgstr "No tienes permiso para acceder a esta página."
+
+msgid "Cadastrar novo"
+msgstr "Registrar nuevo"
+
+msgid "Pendentes"
+msgstr "Pendientes"
+
+msgid "Tokens cadastrados"
+msgstr "Tokens registrados"
+
+msgid "Plano proposta"
+msgstr "Plan propuesto"
+
+msgid "Ver"
+msgstr "Ver"
+
+msgid "menos"
+msgstr "menos"
+
+msgid "mais"
+msgstr "más"
+
+msgid "Convite enviado com sucesso!"
+msgstr "¡Invitación enviada con éxito!"
+
+msgid "Cancelar"
+msgstr "Cancelar"
+
+msgid "Enviar convite"
+msgstr "Enviar invitación"
+
+msgid "Ainda não existem usuários cadastrados"
+msgstr "Aún no hay usuarios registrados"
+
+msgid "Verificação de e-mail pendente"
+msgstr "Verificación de correo electrónico pendiente"
+
+msgid "Link copiado com sucesso!"
+msgstr "¡Enlace copiado con éxito!"
+
+msgid "Erro ao copiar o link!"
+msgstr "¡Error al copiar el enlace!"
+
+msgid "Link de acesso"
+msgstr "Enlace de acceso"
+
+msgid "Copiar"
+msgstr "Copiar"
+
+msgid "Gerar link de acesso"
+msgstr "Generar enlace de acceso"
+
+msgid "Link enviado com sucesso!"
+msgstr "¡Enlace enviado con éxito!"
+
+msgid "Enviar link"
+msgstr "Enviar enlace"
+
+msgid "Salvar alterações"
+msgstr "Guardar cambios"
+
+msgid "A data de expiração deve ser uma data futura"
+msgstr "La fecha de expiración debe ser una fecha futura"
+
+msgid "Confirmar"
+msgstr "Confirmar"
+
+msgid "Mensal"
+msgstr "Mensual"
+
+msgid "Anual"
+msgstr "Anual"
+
+msgid "O desconto não pode ser maior que o valor do plano"
+msgstr "El descuento no puede ser mayor que el valor del plan"
+
+msgid "Período"
+msgstr "Período"
+
+msgid "Valor do plano"
+msgstr "Valor del plan"
+
+msgid "Desconto"
+msgstr "Descuento"
+
+msgid "Valor total"
+msgstr "Valor total"
+
+msgid "Parcelas"
+msgstr "Cuotas"
+
+msgid "Valor da parcela"
+msgstr "Valor de la cuota"
+
+msgid "Validade do plano"
+msgstr "Validez del plan"
+
+msgid "Nome do usuário"
+msgstr "Nombre del usuario"
+
+msgid "Vincular usuário ao perfil de acesso"
+msgstr "Vincular usuario al perfil de acceso"
+
+msgid "Acesse seu e-mail"
+msgstr "Accede a tu correo electrónico"
+
+msgid "Foi enviado um e-mail de verificação para"
+msgstr "Se ha enviado un correo electrónico de verificación a"
+
+msgid "Acesse sua caixa de entrada e siga as instruções para acessar sua conta."
+msgstr ""
+"Accede a tu bandeja de entrada y sigue las instrucciones para acceder a tu "
+"cuenta."
+
+msgid "Formato não suportado! (São permitidos: {{types}})"
+msgstr "¡Formato no compatible! (Se permiten: {{types}})"
+
+msgid "Tamanho do arquivo excede o limite permitido ({{size}}MB)"
+msgstr "El tamaño del archivo excede el límite permitido ({{size}}MB)"
+
+msgid "As senhas não são iguais"
+msgstr "Las contraseñas no coinciden"
+
+msgid "E-mail ou CPF inválido"
+msgstr "Correo electrónico o CPF inválido"
+
+msgid "O plano é obrigatório"
+msgstr "El plan es obligatorio"
+
+msgid "O número de parcelas é obrigatório"
+msgstr "El número de cuotas es obligatorio"
+
+msgid "A data informada é inválida"
+msgstr "La fecha proporcionada no es válida"
+
+msgid "A data de validade do plano deve ser uma data futura"
+msgstr "La fecha de validez del plan debe ser una fecha futura"
+
+msgid "Ainda não existem convites pendentes"
+msgstr "Aún no hay invitaciones pendientes"
+
+msgid "Você não tem autorização para visualizar a lista de convites"
+msgstr "No tienes autorización para ver la lista de invitaciones"
+
+msgid "Você não tem autorização para visualizar a lista de usuários"
+msgstr "No tienes autorización para ver la lista de usuarios"
+
+msgid "Selecione pelo menos uma permissão"
+msgstr "Seleccione al menos un permiso"
+
+msgid "Você não tem autorização para acessar essa página"
+msgstr "No tienes autorización para acceder a esta página"
+
+msgid "Grupo excluído com sucesso!"
+msgstr "¡Grupo eliminado con éxito!"
+
+msgid "Você não tem autorização para editar o perfil de acesso"
+msgstr "No tienes autorización para editar el perfil de acceso"
+
+msgid "Você não tem autorização para deletar o perfil de acesso"
+msgstr "No tienes autorización para eliminar el perfil de acceso"
+
+msgid "Você não tem autorização para adicionar um perfil de acesso"
+msgstr "No tienes autorización para agregar un perfil de acceso"
+
+msgid "Você realmente deseja excluir o perfil de acesso?"
+msgstr "¿Realmente deseas eliminar el perfil de acceso?"
+
+msgid "Sim, quero excluir"
+msgstr "Sí, quiero eliminar"
+
+msgid "Ainda não existem tokens cadastrados"
+msgstr "Aún no hay tokens registrados"
+
+msgid "Você não tem permissão para acessar essa página"
+msgstr "No tienes permiso para acceder a esta página"
+
+msgid "Usuário editado com sucesso!"
+msgstr "¡Usuario editado con éxito!"
+
+msgid "Convite excluído com sucesso!"
+msgstr "¡Invitación eliminada con éxito!"
+
+msgid "Usuário excluído com sucesso!"
+msgstr "¡Usuario eliminado con éxito!"
+
+msgid "Você não tem permissão para editar usuários"
+msgstr "No tienes permiso para editar usuarios"
+
+msgid "Você não tem permissão para deletar convite de usuários"
+msgstr "No tienes permiso para eliminar invitaciones de usuarios"
+
+msgid "Você não tem permissão para deletar usuários"
+msgstr "No tienes permiso para eliminar usuarios"
+
+msgid "Você não tem autorização para ver a lista de usuários e convites"
+msgstr "No tienes autorización para ver la lista de usuarios e invitaciones"
+
+msgid "Você não tem autorização para convidar usuários"
+msgstr "No tienes autorización para invitar usuarios"
+
+msgid "Você realmente deseja excluir o convite a este usuário?"
+msgstr "¿Realmente deseas eliminar la invitación a este usuario?"
+
+msgid "Você realmente deseja excluir o usuário?"
+msgstr "¿Realmente deseas eliminar al usuario?"
+
+msgid "Você não tem autorização para copiar permissões de usuário cadastrado"
+msgstr "No tienes autorización para copiar permisos de un usuario registrado"
+
+msgid "Copiar permissões de usuário cadastrado"
+msgstr "Copiar permisos de usuario registrado"
+
+msgid "Nenhum"
+msgstr "Ninguno"
+
+msgid ""
+"O seu cadastro foi realizado com sucesso! Faça login para acessar a "
+"plataforma."
+msgstr ""
+"¡Tu registro se ha realizado con éxito! Inicia sesión para acceder a la "
+"plataforma."
+
+msgid "E-mail validado com sucesso!"
+msgstr "¡Correo electrónico validado con éxito!"
+
+msgid "Contato"
+msgstr "Contacto"
+
+msgid "Site"
+msgstr "Sitio web"
+
+msgid "Endereço"
+msgstr "Dirección"
+
+msgid "CEP"
+msgstr "Código postal"
+
+msgid "Logradouro"
+msgstr "Calle"
+
+msgid "Bairro"
+msgstr "Barrio"
+
+msgid "Complemento"
+msgstr "Complemento"
+
+msgid "Cidade"
+msgstr "Ciudad"
+
+msgid "Suspensão de plano"
+msgstr "Suspensión del plan"
+
+msgid "Motivo"
+msgstr "Motivo"
+
+msgid "Dados cadastrais"
+msgstr "Datos de registro"
+
+msgid "Histórico"
+msgstr "Historial"
+
+msgid "Atualizar"
+msgstr "Actualizar"
+
+msgid "Meu plano"
+msgstr "Mi plan"
+
+msgid "Valor Plano"
+msgstr "Valor del plan"
+
+msgid "Pagamento"
+msgstr "Pago"
+
+msgid "Clientes"
+msgstr "Clientes"
+
+msgid "Editar cliente"
+msgstr "Editar cliente"
+
+msgid "Novo cliente"
+msgstr "Nuevo cliente"
+
+msgid "Ainda não existem campos cadastrados para a aba selecionada"
+msgstr "Aún no hay campos registrados para la pestaña seleccionada"
+
+msgid "Ainda não existem campos cadastrados para o agrupador selecionado"
+msgstr "Aún no hay campos registrados para el agrupador seleccionado"
+
+msgid "Filtros"
+msgstr "Filtros"
+
+msgid "Ainda não existem clientes cadastrados"
+msgstr "Aún no hay clientes registrados"
+
+msgid "Você realmente deseja excluir o cliente"
+msgstr "¿Realmente deseas eliminar al cliente?"
+
+msgid "Campo excluído com sucesso"
+msgstr "Campo eliminado con éxito"
+
+msgid "Agrupador excluído com sucesso"
+msgstr "Agrupador eliminado con éxito"
+
+msgid "Campos personalizados"
+msgstr "Campos personalizados"
+
+msgid "Você realmente deseja excluir a aba"
+msgstr "¿Realmente deseas eliminar la pestaña?"
+
+msgid "Você realmente deseja excluir o agrupador"
+msgstr "¿Realmente deseas eliminar el agrupador?"
+
+msgid "Você realmente deseja excluir o campo"
+msgstr "¿Realmente deseas eliminar el campo?"
+
+msgid "Dados da empresa atualizados com sucesso!"
+msgstr "¡Datos de la empresa actualizados con éxito!"
+
+msgid "Dados da empresa"
+msgstr "Datos de la empresa"
+
+msgid "Você não tem permissão ver os dados da empresa."
+msgstr "No tienes permiso para ver los datos de la empresa."
+
+msgid "Salvar edição"
+msgstr "Guardar edición"
+
+msgid "Trimestral"
+msgstr "Trimestral"
+
+msgid "Semestral"
+msgstr "Semestral"
+
+msgid "dia"
+msgstr "día"
+
+msgid "dias"
+msgstr "días"
+
+msgid "Valor"
+msgstr "Valor"
+
+msgid "Vigência"
+msgstr "Vigencia"
+
+msgid "Dias faltantes"
+msgstr "Días restantes"
+
+msgid "Renovação automática"
+msgstr "Renovación automática"
+
+msgid "Você não tem permissão para ver o plano da empresa."
+msgstr "No tienes permiso para ver el plan de la empresa."
+
+msgid "Nenhum plano ativo no momento."
+msgstr "No hay ningún plan activo en este momento."
+
+msgid "Plano desconhecido"
+msgstr "Plan desconocido"
+
+msgid "Ativo"
+msgstr "Activo"
+
+msgid "Você não tem permissão para cancelar o plano contratado."
+msgstr "No tienes permiso para cancelar el plan contratado."
+
+msgid "Quero cancelar meu plano!"
+msgstr "¡Quiero cancelar mi plan!"
+
+msgid "Data"
+msgstr "Fecha"
+
+msgid "Etapa"
+msgstr "Etapa"
+
+msgid "Documentação"
+msgstr "Documentación"
+
+msgid "Anexos"
+msgstr "Anexos"
+
+msgid "CEP não encontrado na base de dados"
+msgstr "Código postal no encontrado en la base de datos"
+
+msgid "Pessoa Física"
+msgstr "Persona Física"
+
+msgid "Pessoa Jurídica"
+msgstr "Persona Jurídica"
+
+msgid "Nenhum resultado encontrado"
+msgstr "No se encontraron resultados"
+
+msgid "Estado"
+msgstr "Estado"
+
+msgid "País"
+msgstr "País"
+
+msgid "Logo da empresa alterada com sucesso!"
+msgstr "¡Logo de la empresa cambiado con éxito!"
+
+msgid "Logo empresa"
+msgstr "Logo de la empresa"
+
+msgid "Você não tem permissão para ver os dados da empresa"
+msgstr "No tienes permiso para ver los datos de la empresa"
+
+msgid "Você não tem permissão para ver o plano contratado"
+msgstr "No tienes permiso para ver el plan contratado"
+
+msgid "Acaba em 1 dia"
+msgstr "Termina en 1 día"
+
+msgid "Acaba em {{days}} dias"
+msgstr "Termina en {{days}} días"
+
+msgid "A suspensão do plano foi agendada com sucesso!"
+msgstr "¡La suspensión del plan se ha programado con éxito!"
+
+msgid "A suspensão deve ser uma data futura"
+msgstr "La suspensión debe ser una fecha futura"
+
+msgid "Este campo é obrigatório"
+msgstr "Este campo es obligatorio"
+
+msgid "Não foi possível carregar os dados da empresa"
+msgstr "No fue posible cargar los datos de la empresa"
+
+msgid "Suspender plano"
+msgstr "Suspender plan"
+
+msgid "Não há dados para exibir"
+msgstr "No hay datos para mostrar"
+
+msgid "Ativado"
+msgstr "Activado"
+
+msgid "Encerrado"
+msgstr "Cerrado"
+
+msgid "Suspenso"
+msgstr "Suspendido"
+
+msgid "Suspensão agendada"
+msgstr "Suspensión programada"
+
+msgid "Atualizado"
+msgstr "Actualizado"
+
+msgid "Plano atualizado com sucesso"
+msgstr "Plan actualizado con éxito"
+
+msgid "Não há plano ativo para exibir"
+msgstr "No hay plan activo para mostrar"
+
+msgid "Você não tem autorização para visualizar os usuários"
+msgstr "No tienes autorización para ver a los usuarios"
+
+msgid ""
+"Esperamos que tenha aproveitado sua experiência com nosso "
+"sistema!<br/>Informamos que sua assinatura do <strong>plano de "
+"teste</strong> foi <strong>finalizada</strong>."
+msgstr ""
+"¡Esperamos que hayas disfrutado de tu experiencia con nuestro "
+"sistema!<br/>Te informamos que tu suscripción al <strong>plan de "
+"prueba</strong> ha <strong>finalizado</strong>."
+
+msgid ""
+"Para continuar utilizando todos os recursos sem interrupções, fale com um "
+"de nossos especialistas e escolha um de nossos <strong>planos "
+"disponíveis</strong> e renove sua <strong>assinatura</strong> agora mesmo."
+msgstr ""
+"Para seguir utilizando todos los recursos sin interrupciones, habla con uno "
+"de nuestros especialistas y elige uno de nuestros <strong>planes "
+"disponibles</strong> y renueva tu <strong>suscripción</strong> ahora mismo."
+
+msgid "Falar com o seu vendedor"
+msgstr "Hablar con tu vendedor"
+
+msgid "Olá, gostaria de saber mais sobre os planos disponíveis!"
+msgstr "Hola, me gustaría saber más sobre los planes disponibles."
+
+msgid "Plano teste expirou!"
+msgstr "¡El plan de prueba ha expirado!"
+
+msgid "Limpar todos"
+msgstr "Limpiar todo"
+
+msgid "Novo campo"
+msgstr "Nuevo campo"
+
+msgid "Valor inicial"
+msgstr "Valor inicial"
+
+msgid "Marcado por padrão"
+msgstr "Marcado por defecto"
+
+msgid "Sim"
+msgstr "Sí"
+
+msgid "Não"
+msgstr "No"
+
+msgid ""
+"Valor definido como padrão para novos formulários, o usuário poderá editar "
+"antes de enviar o formulário."
+msgstr ""
+"Valor definido como predeterminado para nuevos formularios, el usuario "
+"podrá editar antes de enviar el formulario."
+
+msgid "Adicione uma opção"
+msgstr "Añade una opción"
+
+msgid "Adicionar"
+msgstr "Añadir"
+
+msgid "Selecione o tipo de campo"
+msgstr "Selecciona el tipo de campo"
+
+msgid "Configurações do campo"
+msgstr "Configuraciones del campo"
+
+msgid "Qual a largura do campo? *"
+msgstr "¿Cuál es el ancho del campo? *"
+
+msgid "Qual aba pertence? *"
+msgstr "¿A qué pestaña pertenece? *"
+
+msgid "Selecione"
+msgstr "Selecciona"
+
+msgid "Qual agrupador pertence?"
+msgstr "¿A qué agrupador pertenece?"
+
+msgid "Editar agrupador"
+msgstr "Editar agrupador"
+
+msgid "Novo agrupador"
+msgstr "Nuevo agrupador"
+
+msgid "Agrupadores atuais"
+msgstr "Agrupadores actuales"
+
+msgid "Configurações do agrupador"
+msgstr "Configuraciones del agrupador"
+
+msgid "Posição do agrupador"
+msgstr "Posición del agrupador"
+
+msgid "Qual aba pertence?"
+msgstr "¿A qué pestaña pertenece?"
+
+msgid "{{name}} logo"
+msgstr "Logo de {{name}}"
+
+msgid "Logo portal de repasse"
+msgstr "Logo del portal de transferencia"
+
+msgid "Este módulo não está disponível no seu plano atual!"
+msgstr "¡Este módulo no está disponible en tu plan actual!"
+
+msgid "Ocorreu um erro de conflito. Verifique os dados e tente novamente."
+msgstr "Ocurrió un error de conflicto. Verifica los datos e inténtalo nuevamente."
+
+msgid "O recurso solicitado não existe ou pode ter sido removido. "
+msgstr "El recurso solicitado no existe o puede haber sido eliminado."
+
+msgid "O número informado é inválido"
+msgstr "El número proporcionado es inválido"
+
+msgid "O site informado é inválido"
+msgstr "El sitio proporcionado es inválido"
+
+msgid "O CEP informado é inválido"
+msgstr "El código postal proporcionado es inválido"
+
+msgid "Nome é obrigatório"
+msgstr "El nombre es obligatorio"
+
+msgid "E-mail é obrigatório"
+msgstr "El correo electrónico es obligatorio"
+
+msgid "E-mail inválido"
+msgstr "Correo electrónico inválido"
+
+msgid "Este campo deve conter no máximo {{max}} caracteres"
+msgstr "Este campo debe contener como máximo {{max}} caracteres"
+
+msgid "Editar análise"
+msgstr "Editar análisis"
+
+msgid "Análise atualizada com sucesso!"
+msgstr "¡Análisis actualizado con éxito!"
+
+msgid "Nova análise"
+msgstr "Nuevo análisis"
+
+msgid "Você não tem autorização para criar uma nova análise"
+msgstr "No tienes autorización para crear un nuevo análisis"
+
+msgid "Análise criada com sucesso!"
+msgstr "¡Análisis creado con éxito!"
+
+msgid "Você não tem autorização para adicionar uma nova análise"
+msgstr "No tienes autorización para añadir un nuevo análisis"
+
+msgid "Nenhuma análise foi encontrada"
+msgstr "No se encontró ningún análisis"
+
+msgid "Você não tem autorização para visualizar a lista de análises"
+msgstr "No tienes autorización para ver la lista de análisis"
+
+msgid "Você não tem permissão para editar clientes"
+msgstr "No tienes permiso para editar clientes"
+
+msgid "Análise"
+msgstr "Análisis"
+
+msgid "Ative ao menos uma coluna para ver os dados!"
+msgstr "¡Activa al menos una columna para ver los datos!"
+
+msgid "Você não tem permissão para deletar clientes"
+msgstr "No tienes permiso para eliminar clientes"
+
+msgid "Cliente excluído com sucesso!"
+msgstr "¡Cliente eliminado con éxito!"
+
+msgid "Você não tem autorização para visualizar a lista de clientes"
+msgstr "No tienes autorización para ver la lista de clientes"
+
+msgid "Pesquisar cliente"
+msgstr "Buscar cliente"
+
+msgid "Você não tem autorização para adicionar um novo cliente"
+msgstr "No tienes autorización para añadir un nuevo cliente"
+
+msgid ""
+"Não é possível excluir agrupador, pois ele possui campos associados. "
+"Remova-os antes de excluí-lo."
+msgstr ""
+"No es posible eliminar el agrupador porque tiene campos asociados. "
+"Elimínalos antes de borrarlo."
+
+msgid "Posição alterada com sucesso!"
+msgstr "¡Posición cambiada con éxito!"
+
+msgid ""
+"Não é possível excluir a aba, pois ela possui campos ou grupos associados. "
+"Remova-os antes de excluí-la."
+msgstr ""
+"No es posible eliminar la pestaña porque tiene campos o grupos asociados. "
+"Elimínalos antes de borrarla."
+
+msgid "Tipo de parceiros"
+msgstr "Tipo de socios"
+
+msgid "Tipo"
+msgstr "Tipo"
+
+msgid "Contatos"
+msgstr "Contactos"
+
+msgid "Contato {{idx}}"
+msgstr "Contacto {{idx}}"
+
+msgid "Adicionar contato"
+msgstr "Agregar contacto"
+
+msgid "Parceiro editado com sucesso!"
+msgstr "¡Socio editado con éxito!"
+
+msgid "Parceiros"
+msgstr "Socios"
+
+msgid "Editar parceiro"
+msgstr "Editar socio"
+
+msgid "Parceiro"
+msgstr "Socio"
+
+msgid "Parceiro criado com sucesso!"
+msgstr "¡Socio creado con éxito!"
+
+msgid "Adicionar parceiro"
+msgstr "Agregar socio"
+
+msgid "Corretor"
+msgstr "Corredor"
+
+msgid "Vendedor externo"
+msgstr "Vendedor externo"
+
+msgid "Assessoria"
+msgstr "Asesoría"
+
+msgid ""
+"Você não tem autorização para excluir esse parceiro. Este parceiro pode "
+"estar vinculado a uma análise."
+msgstr ""
+"No tienes autorización para eliminar este socio. Este socio puede estar "
+"vinculado a un análisis."
+
+msgid "Parceiro excluído com sucesso!"
+msgstr "¡Socio eliminado con éxito!"
+
+msgid "Você não tem permissão para editar parceiros"
+msgstr "No tienes permiso para editar socios"
+
+msgid "Você não tem permissão para deletar parceiros"
+msgstr "No tienes permiso para eliminar socios"
+
+msgid "Você não tem autorização para visualizar a lista de parceiros"
+msgstr "No tienes autorización para ver la lista de socios"
+
+msgid "Você não tem autorização para adicionar parceiros"
+msgstr "No tienes autorización para añadir socios"
+
+msgid "Lista de Parceiros"
+msgstr "Lista de socios"
+
+msgid "Ainda não existem parceiros adicionados"
+msgstr "No hay socios agregados aún"
+
+msgid "Você realmente deseja excluir o parceiro?"
+msgstr "¿Realmente deseas eliminar al socio?"
+
+msgid "Selecione um arquivo para anexar"
+msgstr "Selecciona un archivo para adjuntar"
+
+msgid "O nome é obrigatório"
+msgstr "El nombre es obligatorio"
+
+msgid "Anexo adicionado com sucesso"
+msgstr "¡Adjunto agregado con éxito!"
+
+msgid "Novo anexo"
+msgstr "Nuevo adjunto"
+
+msgid "Adicionar anexo"
+msgstr "Agregar adjunto"
+
+msgid "Outros anexos"
+msgstr "Otros adjuntos"
+
+msgid "Data inclusão"
+msgstr "Fecha de inclusión"
+
+msgid "Anexo"
+msgstr "Adjunto"
+
+msgid "O anexo foi deletado com sucesso."
+msgstr "¡El adjunto fue eliminado con éxito!"
+
+msgid "Ainda não existem anexos cadastrados."
+msgstr "No hay adjuntos registrados aún."
+
+msgid "Apenas documentos estão anexados no momento."
+msgstr "Solo documentos están adjuntos por el momento."
+
+msgid "Baixar todos arquivos"
+msgstr "Descargar todos los archivos"
+
+msgid "Pesquise por {{key}}"
+msgstr "Busca por {{key}}"
+
+msgid "Indefinido(a)"
+msgstr "Indefinido(a)"
+
+msgid "Criador"
+msgstr "Creador"
+
+msgid "Progresso"
+msgstr "Progreso"
+
+msgid "100%"
+msgstr "100%"
+
+msgid "Proponente"
+msgstr "Solicitante"
+
+msgid "Dados do cliente"
+msgstr "Datos del cliente"
+
+msgid "Responsáveis"
+msgstr "Responsables"
+
+msgid "Responsável"
+msgstr "Responsable"
+
+msgid "Total venda"
+msgstr "Venta total"
+
+msgid "Total pagamento"
+msgstr "Pago total"
+
+msgid "Valor financiamento"
+msgstr "Monto financiado"
+
+msgid "Valor subsídio"
+msgstr "Monto de subsidio"
+
+msgid "FGTS"
+msgstr "FGTS"
+
+msgid "Entrada"
+msgstr "Entrada"
+
+msgid "Recurso próprio"
+msgstr "Recurso propio"
+
+msgid "Valor imóvel"
+msgstr "Valor de la propiedad"
+
+msgid "Valor desconto"
+msgstr "Valor de descuento"
+
+msgid "Ainda não existem campos cadastrados para esta aba."
+msgstr "No hay campos registrados para esta pestaña aún."
+
+msgid "Ainda não existem campos cadastrados para este agrupador."
+msgstr "No hay campos registrados para este agrupador aún."
+
+msgid "Anexar"
+msgstr "Adjuntar"
+
+msgid "Data emissão"
+msgstr "Fecha de emisión"
+
+msgid "Data validade"
+msgstr "Fecha de vencimiento"
+
+msgid "Descrição"
+msgstr "Descripción"
+
+msgid "Obrigatório"
+msgstr "Obligatorio"
+
+msgid "Status"
+msgstr "Estado"
+
+msgid "Válido até"
+msgstr "Válido hasta"
+
+msgid "Arquivo anexado com sucesso!"
+msgstr "¡Archivo adjuntado con éxito!"
+
+msgid "Arquivo alterado com sucesso!"
+msgstr "¡Archivo cambiado con éxito!"
+
+msgid "Documentos pessoais"
+msgstr "Documentos personales"
+
+msgid "Entregue"
+msgstr "Entregado"
+
+msgid "Dispensado"
+msgstr "Eximido"
+
+msgid "Dt. inclusão"
+msgstr "Fecha de inclusión"
+
+msgid "Categoria"
+msgstr "Categoría"
+
+msgid "Prazo"
+msgstr "Plazo"
+
+msgid "Você não tem permissão para editar análises"
+msgstr "No tienes permiso para editar análisis"
+
+msgid "Pesquisar análise"
+msgstr "Buscar análisis"
+
+msgid "Colunas"
+msgstr "Columnas"
+
+msgid "Campo obrigatório"
+msgstr "Campo obligatorio"
+
+msgid "Existem campos sem preencher na aba(s): "
+msgstr "Hay campos sin completar en la(s) pestaña(s): "
+
+msgid "Cliente atualizado com sucesso!"
+msgstr "¡Cliente actualizado con éxito!"
+
+msgid "Cliente criado com sucesso!"
+msgstr "¡Cliente creado con éxito!"
+
+msgid "Análise de crédito"
+msgstr "Análisis de crédito"
+
+msgid "Cadastrar análise"
+msgstr "Registrar análisis"
+
+msgid "Cadastrar contrato"
+msgstr "Registrar contrato"
+
+msgid "Editar campo"
+msgstr "Editar campo"
+
+msgid "Erros encontrados nos campos. Corrija antes de salvar as alterações"
+msgstr "Errores encontrados en los campos. Corrige antes de guardar los cambios"
+
+msgid "O documento foi atualizado com sucesso!"
+msgstr "¡El documento fue actualizado con éxito!"
+
+msgid "Os documentos foram atualizados com sucesso!"
+msgstr "¡Los documentos fueron actualizados con éxito!"
+
+msgid "Erros encontrados na(s) aba(s): {{tabs}}."
+msgstr "Errores encontrados en la(s) pestaña(s): {{tabs}}."
+
+msgid "Data inválida"
+msgstr "Fecha inválida"
+
+msgid "É necessário adicionar pelo menos um proponente na análise!"
+msgstr "¡Es necesario agregar al menos un solicitante en el análisis!"
+
+msgid "É necessário adicionar pelo menos um usuário responsável na análise!"
+msgstr "¡Es necesario agregar al menos un usuario responsable en el análisis!"
+
+msgid "É necessário adicionar pelo menos um parceiro na análise!"
+msgstr "¡Es necesario agregar al menos un socio en el análisis!"
+
+msgid "É necessário adicionar pelo menos um contato responsável para cada parceiro!"
+msgstr "¡Es necesario agregar al menos un contacto responsable para cada socio!"
+
+msgid "Você não tem permissão para adicionar clientes"
+msgstr "No tienes permiso para agregar clientes"
+
+msgid "Dt. vencimento"
+msgstr "Fecha de vencimiento"
+
+msgid "Data emissão do contrato"
+msgstr "Fecha de emisión del contrato"
+
+msgid "Período inicial"
+msgstr "Período inicial"
+
+msgid "Período final"
+msgstr "Período final"
+
+msgid "Dados do vendedor"
+msgstr "Datos del vendedor"
+
+msgid "Empreendimento"
+msgstr "Emprendimiento"
+
+msgid "Evolução das etapas"
+msgstr "Evolución de las etapas"
+
+msgid "Datas"
+msgstr "Fechas"
+
+msgid "Vendedor"
+msgstr "Vendedor"
+
+msgid "Saiu da etapa"
+msgstr "Salió de la etapa"
+
+msgid "Entrou na etapa"
+msgstr "Entró en la etapa"
+
+msgid "Periodo inicial"
+msgstr "Período inicial"
+
+msgid "Periodo final"
+msgstr "Período final"
+
+msgid "Selecione a(s) etapa(s)"
+msgstr "Seleccione la(s) etapa(s)"
+
+msgid "Construtora"
+msgstr "Constructora"
+
+msgid "Unidade"
+msgstr "Unidad"
+
+msgctxt "name}}:"
+msgid "Plano {{plan"
+msgstr "Plan {{plan_name}}:"
+
+msgctxt "one"
+msgid "{{count}}º Parceiro"
+msgstr "{{count}}º socio"
+
+msgctxt "one"
+msgid "{{count}}º Proponente"
+msgstr "{{count}}º solicitante"
+
+msgctxt "one"
+msgid "{{count}}º Responsável"
+msgstr "{{count}}º responsable"
+
+msgctxt "one"
+msgid "{{count}} coluna"
+msgstr "{{count}} columna"
+
+msgctxt "other"
+msgid "{{count}}º Parceiro"
+msgstr "{{count}}º socio"
+
+msgctxt "other"
+msgid "{{count}}º Proponente"
+msgstr "{{count}}º solicitante"
+
+msgctxt "other"
+msgid "{{count}}º Responsável"
+msgstr "{{count}}º responsable"
+
+msgctxt "other"
+msgid "{{count}} coluna"
+msgstr "{{count}} columnas"
+
+msgctxt "two"
+msgid "{{count}}º Parceiro"
+msgstr "{{count}}º socios"
+
+msgctxt "two"
+msgid "{{count}}º Proponente"
+msgstr "{{count}}º solicitantes"
+
+msgctxt "two"
+msgid "{{count}}º Responsável"
+msgstr "{{count}}º responsables"
+
+msgctxt "few"
+msgid "{{count}}º Parceiro"
+msgstr "{{count}}º socios"
+
+msgctxt "few"
+msgid "{{count}}º Proponente"
+msgstr "{{count}}º solicitantes"
+
+msgctxt "few"
+msgid "{{count}}º Responsável"
+msgstr "{{count}}º responsables"
+
+msgctxt "many"
+msgid "{{count}} coluna"
+msgstr "{{count}} columnas"

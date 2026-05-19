@@ -1,0 +1,2303 @@
+# Translations for the Portal de Repasse project
+# Copyright (C) 2024 Matheus Elyasha Lopes
+# Matheus Elyasha Lopes <matheus.elyasha.01tec@gmail.com>, 2024.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-07 16:53-0300\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.8\n"
+
+#: config/settings/base.py:35
+msgid "English"
+msgstr "Inglês"
+
+#: config/settings/base.py:36
+msgid "Spanish"
+msgstr "Espanhol"
+
+#: config/settings/base.py:37
+msgid "Brazilian Portuguese"
+msgstr "Português Brasileiro"
+
+#: portalderepasse/analysis/admin.py:104 portalderepasse/analysis/admin.py:194
+#: portalderepasse/analysis/admin.py:251 portalderepasse/analysis/admin.py:298
+#: portalderepasse/analysis/admin.py:344 portalderepasse/analysis/admin.py:387
+#: portalderepasse/analysis/admin.py:443 portalderepasse/analysis/admin.py:499
+#: portalderepasse/contracts/admin.py:106
+#: portalderepasse/contracts/admin.py:191
+#: portalderepasse/contracts/admin.py:238
+#: portalderepasse/contracts/admin.py:284
+#: portalderepasse/contracts/admin.py:327
+#: portalderepasse/contracts/admin.py:383
+#: portalderepasse/contracts/admin.py:439 portalderepasse/workflow/admin.py:88
+#: portalderepasse/workflow/admin.py:149 portalderepasse/workflow/admin.py:212
+#: portalderepasse/workflow/admin.py:265
+msgid "Timestamps"
+msgstr "Registro de Horários"
+
+#: portalderepasse/analysis/admin.py:245 portalderepasse/contracts/admin.py:185
+msgid "Field Configuration"
+msgstr "Configuração de campo"
+
+#: portalderepasse/analysis/admin.py:464 portalderepasse/contracts/admin.py:404
+msgid "Responsible Contacts"
+msgstr "Contatos responsáveis"
+
+#: portalderepasse/analysis/api/views.py:345
+#: portalderepasse/contracts/api/views.py:302
+msgid "Não há email cadastrado para o(s) cliente(s)."
+msgstr ""
+
+#: portalderepasse/analysis/api/views.py:351
+#: portalderepasse/contracts/api/views.py:308
+msgid "Customer portal"
+msgstr "Portal do cliente"
+
+#: portalderepasse/analysis/api/views.py:445
+#: portalderepasse/analysis/api/views.py:516
+#: portalderepasse/contracts/api/views.py:194
+#: portalderepasse/contracts/api/views.py:265
+msgid "Nenhum arquivo encontrado."
+msgstr ""
+
+#: portalderepasse/analysis/models.py:65
+#, fuzzy
+#| msgid "Dynamic fields for customer documents required for this analysis."
+msgid "Dynamic fields required for this analysis."
+msgstr ""
+"Campos dinâmicos para documentos do cliente necessários para essa análise."
+
+#: portalderepasse/analysis/models.py:71
+#, fuzzy
+#| msgid "Dynamic fields for customer documents required for this analysis."
+msgid "Dynamic fields unrequired for this analysis."
+msgstr ""
+"Campos dinâmicos para documentos do cliente necessários para essa análise."
+
+#: portalderepasse/analysis/models.py:92 portalderepasse/analysis/models.py:310
+#: portalderepasse/analysis/models.py:382
+#: portalderepasse/analysis/models.py:452
+#: portalderepasse/analysis/models.py:592
+msgid "analysis"
+msgstr "análise"
+
+#: portalderepasse/analysis/models.py:93
+msgid "analyses"
+msgstr "análises"
+
+#: portalderepasse/analysis/models.py:111
+#, fuzzy
+#| msgid ""
+#| "Analysis must have a company before setting required customer dynamic "
+#| "fields."
+msgid "Analysis must have a company before setting required dynamic fields."
+msgstr ""
+"A análise deve ter uma empresa antes de definir os campos dinâmicos "
+"obrigatórios do cliente."
+
+#: portalderepasse/analysis/models.py:132
+#, fuzzy
+#| msgid ""
+#| "The following dynamic fields do not meet the requirements (must belong to "
+#| "the same company, have module='customers', and is_required=False): %s"
+msgid ""
+"The following dynamic fields do not meet the requirements (must belong to "
+"the same company, and have module equal to 'customers' or 'analysis'): {}"
+msgstr ""
+"Os seguintes campos dinâmicos não atendem aos requisitos (devem pertencer à "
+"mesma empresa, ter module='customers' e is_required=False): %s"
+
+#: portalderepasse/analysis/models.py:203
+msgid "Pontuação da análise"
+msgstr "Pontuação da análise"
+
+#: portalderepasse/analysis/models.py:259
+msgid "The dynamic field must belong to the analysis's company."
+msgstr "O campo dinâmico deve pertencer à empresa da análise."
+
+#: portalderepasse/analysis/models.py:268
+#, fuzzy
+#| msgid "Value must be one of {select_options}"
+msgid "Value must be one of the predefined "
+msgstr "O valor deve ser um de {select_options}"
+
+#: portalderepasse/analysis/models.py:279
+#: portalderepasse/customers/models.py:140
+#, fuzzy
+#| msgid "Value exceeds maximum length of {self.field.max_length} characters."
+msgid "Value exceeds maximum length of "
+msgstr ""
+"O valor excede o comprimento máximo de {self.field.max_length} caracteres."
+
+#: portalderepasse/analysis/models.py:312
+msgid ""
+"The analysis associated with this responsibility. Links to a specific user "
+"record."
+msgstr ""
+"A análise associada a essa responsabilidade. Vincula a um registro de "
+"usuário específico."
+
+#: portalderepasse/analysis/models.py:320
+#: portalderepasse/contracts/models.py:305 portalderepasse/users/models.py:240
+msgid "user"
+msgstr "usuário"
+
+#: portalderepasse/analysis/models.py:322
+msgid ""
+"The user assigned as responsible for this analysis. Cannot be deleted while "
+"linked."
+msgstr ""
+"O usuário designado como responsável por essa análise. Não pode ser excluído "
+"enquanto estiver vinculado."
+
+#: portalderepasse/analysis/models.py:330
+#: portalderepasse/analysis/models.py:406
+#: portalderepasse/analysis/models.py:493
+#: portalderepasse/analysis/models.py:606
+#: portalderepasse/companies/models.py:374
+#: portalderepasse/companies/models.py:442
+#: portalderepasse/contracts/models.py:315
+#: portalderepasse/contracts/models.py:391
+#: portalderepasse/contracts/models.py:478
+#: portalderepasse/contracts/models.py:591
+#: portalderepasse/contracts/models.py:673
+msgid "creator"
+msgstr "criador"
+
+#: portalderepasse/analysis/models.py:332
+#: portalderepasse/contracts/models.py:317
+msgid ""
+"The user who created this responsibility assignment. Cannot be deleted while "
+"linked."
+msgstr ""
+"O usuário que criou essa atribuição de responsabilidade. Não pode ser "
+"excluído enquanto estiver vinculado."
+
+#: portalderepasse/analysis/models.py:338
+#: portalderepasse/analysis/models.py:411
+#: portalderepasse/analysis/models.py:498
+#: portalderepasse/analysis/models.py:611
+#: portalderepasse/companies/models.py:379
+#: portalderepasse/companies/models.py:454
+#: portalderepasse/contracts/models.py:323
+#: portalderepasse/contracts/models.py:396
+#: portalderepasse/contracts/models.py:483
+#: portalderepasse/contracts/models.py:596
+#: portalderepasse/contracts/models.py:678
+msgid "created at"
+msgstr "criado em"
+
+#: portalderepasse/analysis/models.py:340
+#: portalderepasse/contracts/models.py:325
+msgid ""
+"The timestamp when this responsibility assignment was created. Automatically "
+"set by the system."
+msgstr ""
+"O registro de data e hora em que essa atribuição de responsabilidade foi "
+"criada. Definido automaticamente pelo sistema."
+
+#: portalderepasse/analysis/models.py:346
+#: portalderepasse/analysis/models.py:416
+#: portalderepasse/analysis/models.py:503
+#: portalderepasse/analysis/models.py:616
+#: portalderepasse/companies/models.py:383
+#: portalderepasse/companies/models.py:462
+#: portalderepasse/contracts/models.py:331
+#: portalderepasse/contracts/models.py:401
+#: portalderepasse/contracts/models.py:488
+#: portalderepasse/contracts/models.py:601
+#: portalderepasse/contracts/models.py:683
+msgid "updated at"
+msgstr "atualizado em"
+
+#: portalderepasse/analysis/models.py:348
+#: portalderepasse/contracts/models.py:333
+msgid ""
+"The timestamp when this responsibility assignment was last updated. "
+"Automatically updated by the system."
+msgstr ""
+"O registro de data e hora em que essa atribuição de responsabilidade foi "
+"atualizada pela última vez. Atualizado automaticamente pelo sistema."
+
+#: portalderepasse/analysis/models.py:355
+msgid "analysis responsibility"
+msgstr "responsabilidade pela análise"
+
+#: portalderepasse/analysis/models.py:356
+msgid "analysis responsibilities"
+msgstr "responsabilidades de análise"
+
+#: portalderepasse/analysis/models.py:362
+msgid "This user is already assigned as a responsible for this analysis."
+msgstr "Esse usuário já está atribuído como responsável por essa análise."
+
+#: portalderepasse/analysis/models.py:383
+msgid "The analysis associated with this partnership."
+msgstr "A análise associada a essa parceria."
+
+#: portalderepasse/analysis/models.py:389
+#: portalderepasse/companies/models.py:388
+#: portalderepasse/companies/models.py:432
+#: portalderepasse/contracts/models.py:374
+msgid "company partner"
+msgstr "parceiro da empresa"
+
+#: portalderepasse/analysis/models.py:390
+msgid "The company partner assigned as responsible for this analysis."
+msgstr "O parceiro da empresa atribuído como responsável por essa análise."
+
+#: portalderepasse/analysis/models.py:395
+#: portalderepasse/contracts/models.py:380
+msgid "responsible contacts"
+msgstr "contatos responsáveis"
+
+#: portalderepasse/analysis/models.py:397
+msgid ""
+"The responsible contacts of the partner assigned as responsible for this "
+"analysis."
+msgstr ""
+"Os contatos responsáveis do parceiro designado como responsável por essa "
+"análise."
+
+#: portalderepasse/analysis/models.py:407
+#: portalderepasse/contracts/models.py:392
+msgid "The user who created this partnership assignment."
+msgstr "O usuário que criou essa atribuição de parceria."
+
+#: portalderepasse/analysis/models.py:412
+#: portalderepasse/contracts/models.py:397
+msgid "The timestamp when this partnership assignment was created."
+msgstr ""
+"O registro de data e hora em que essa atribuição de parceria foi criada."
+
+#: portalderepasse/analysis/models.py:417
+#: portalderepasse/contracts/models.py:402
+msgid "The timestamp when this partnership assignment was last updated."
+msgstr ""
+"O registro de data e hora em que essa atribuição de parceria foi atualizada "
+"pela última vez."
+
+#: portalderepasse/analysis/models.py:422
+msgid "analysis partnership"
+msgstr "parceria para análise"
+
+#: portalderepasse/analysis/models.py:423
+msgid "analysis partnerships"
+msgstr "parcerias para análise"
+
+#: portalderepasse/analysis/models.py:429
+msgid "This company partner is already assigned to this analysis."
+msgstr "Esse parceiro da empresa já está atribuído a essa análise."
+
+#: portalderepasse/analysis/models.py:444
+#: portalderepasse/contracts/models.py:429
+msgid "Evolution"
+msgstr ""
+
+#: portalderepasse/analysis/models.py:445
+#: portalderepasse/contracts/models.py:430
+msgid "Note"
+msgstr ""
+
+#: portalderepasse/analysis/models.py:453
+#, fuzzy
+#| msgid "The analysis associated with this partnership."
+msgid "The analysis associated with this log or note."
+msgstr "A análise associada a essa parceria."
+
+#: portalderepasse/analysis/models.py:461
+#: portalderepasse/contracts/models.py:446
+msgid "from stage"
+msgstr ""
+
+#: portalderepasse/analysis/models.py:462
+#: portalderepasse/contracts/models.py:447
+msgid "The previous stage in the evolution."
+msgstr ""
+
+#: portalderepasse/analysis/models.py:470
+#: portalderepasse/contracts/models.py:455
+msgid "to stage"
+msgstr ""
+
+#: portalderepasse/analysis/models.py:471
+#: portalderepasse/contracts/models.py:456
+msgid "The next stage in the evolution."
+msgstr ""
+
+#: portalderepasse/analysis/models.py:475
+#: portalderepasse/contracts/models.py:460
+msgid "reason"
+msgstr ""
+
+#: portalderepasse/analysis/models.py:476
+#: portalderepasse/contracts/models.py:461
+msgid "The reason for the evolution."
+msgstr ""
+
+#: portalderepasse/analysis/models.py:480
+#: portalderepasse/contracts/models.py:465
+msgid "note"
+msgstr ""
+
+#: portalderepasse/analysis/models.py:481
+#: portalderepasse/contracts/models.py:466
+msgid "The note content."
+msgstr ""
+
+#: portalderepasse/analysis/models.py:486
+#: portalderepasse/contracts/models.py:471
+#: portalderepasse/contracts/models.py:640
+msgid "type"
+msgstr ""
+
+#: portalderepasse/analysis/models.py:487
+#: portalderepasse/contracts/models.py:472
+msgid "The type of this record: evolution or note."
+msgstr ""
+
+#: portalderepasse/analysis/models.py:494
+#: portalderepasse/contracts/models.py:479
+#, fuzzy
+#| msgid "The user who created this application assignment."
+msgid "The user who created this log or note."
+msgstr "O usuário que criou essa atrbuição de requerimento."
+
+#: portalderepasse/analysis/models.py:499
+#: portalderepasse/contracts/models.py:484
+#, fuzzy
+#| msgid "The timestamp when this application was created."
+msgid "The timestamp when this record was created."
+msgstr "O registro de data e hora em que esse requerimento foi criado."
+
+#: portalderepasse/analysis/models.py:504
+#: portalderepasse/contracts/models.py:489
+#, fuzzy
+#| msgid "The timestamp when this application was last updated."
+msgid "The timestamp when this record was last updated."
+msgstr ""
+"O registro de data e hora em que o requerimento foi atualizado pela última "
+"vez."
+
+#: portalderepasse/analysis/models.py:509
+#, fuzzy
+#| msgid "analysis"
+msgid "analysis log"
+msgstr "analises"
+
+#: portalderepasse/analysis/models.py:510
+#, fuzzy
+#| msgid "analysis"
+msgid "analysis logs"
+msgstr "analises"
+
+#: portalderepasse/analysis/models.py:524
+#: portalderepasse/contracts/models.py:509
+msgid "For evolution type, to_stage must be filled."
+msgstr ""
+
+#: portalderepasse/analysis/models.py:531
+#: portalderepasse/contracts/models.py:516
+msgid ""
+"For evolution type, from_stage must be filled except for the first evolution."
+msgstr ""
+
+#: portalderepasse/analysis/models.py:537
+#: portalderepasse/contracts/models.py:522
+msgid "From stage and to stage must be different for evolution."
+msgstr ""
+
+#: portalderepasse/analysis/models.py:545
+#: portalderepasse/contracts/models.py:530
+msgid "From stage must match the current stage for non-first evolutions."
+msgstr ""
+
+#: portalderepasse/analysis/models.py:551
+#: portalderepasse/contracts/models.py:536
+msgid "For note type, note must be filled."
+msgstr ""
+
+#: portalderepasse/analysis/models.py:555
+#: portalderepasse/contracts/models.py:540
+msgid ""
+"For note type, only note should be filled; from_stage, to_stage, and reason "
+"should be empty."
+msgstr ""
+
+#: portalderepasse/analysis/models.py:560
+#: portalderepasse/contracts/models.py:545
+msgid "Invalid type. Must be 'evolution' or 'note'."
+msgstr ""
+
+#: portalderepasse/analysis/models.py:593
+msgid "The analysis associated with this application."
+msgstr "A análise associada a esse requerimento."
+
+#: portalderepasse/analysis/models.py:599
+#: portalderepasse/contracts/models.py:584
+#: portalderepasse/customers/models.py:34
+#: portalderepasse/customers/models.py:35
+msgid "customer"
+msgstr "cliente"
+
+#: portalderepasse/analysis/models.py:600
+msgid "The customer associated with this analysis application."
+msgstr "O cliente associado a esse requerimento de análise."
+
+#: portalderepasse/analysis/models.py:607
+#: portalderepasse/contracts/models.py:592
+msgid "The user who created this application assignment."
+msgstr "O usuário que criou essa atrbuição de requerimento."
+
+#: portalderepasse/analysis/models.py:612
+#: portalderepasse/contracts/models.py:597
+msgid "The timestamp when this application was created."
+msgstr "O registro de data e hora em que esse requerimento foi criado."
+
+#: portalderepasse/analysis/models.py:617
+#: portalderepasse/contracts/models.py:602
+msgid "The timestamp when this application was last updated."
+msgstr ""
+"O registro de data e hora em que o requerimento foi atualizado pela última "
+"vez."
+
+#: portalderepasse/analysis/models.py:622
+msgid "analysis application"
+msgstr "requerimento de análise"
+
+#: portalderepasse/analysis/models.py:623
+msgid "analysis applications"
+msgstr "requerimentos de análise"
+
+#: portalderepasse/analysis/models.py:629
+#: portalderepasse/contracts/models.py:614
+msgid ""
+"This customer is already assigned as an applicant for this company partner."
+msgstr ""
+"Esse cliente já está atribuído como requerente a esse parceiro da empresa."
+
+#: portalderepasse/analysis/validators.py:25
+msgid "Analysis already migrated."
+msgstr "Análise já migrada."
+
+#: portalderepasse/analysis/validators.py:48
+#, python-brace-format
+msgid ""
+"You need to fill this correspondent contract required field in migrating "
+"analysis: {field_name}"
+msgstr ""
+"Você precisa preencher esse campo obrigatório de contrato nessa análise para "
+"migra-la: {field_name}"
+
+#: portalderepasse/analysis/validators.py:74
+#, python-brace-format
+msgid ""
+"You need to upload this correspondent contract required document in "
+"migrating analysis: {field_name}"
+msgstr ""
+"Você precisa fazer upload esse documento obrigatório de contrato nessa "
+"análise para migra-la: {field_name}"
+
+#: portalderepasse/analysis/validators.py:107
+#, python-brace-format
+msgid "'{field_name}' field is not from same type."
+msgstr ""
+
+#: portalderepasse/analysis/validators.py:117
+#, python-brace-format
+msgid ""
+"Value of '{field_name}' analysis field exceed max contract field length."
+msgstr ""
+
+#: portalderepasse/analysis/validators.py:126
+#, fuzzy, python-brace-format
+#| msgid "Value must be one of {select_options}"
+msgid "'{value}' is not in contract field select options."
+msgstr "O valor deve ser um de {select_options}"
+
+#: portalderepasse/analysis/validators.py:147
+#: portalderepasse/contracts/validators.py:22
+#, python-brace-format
+msgid "The following dynamic fields are invalid: {fields}."
+msgstr ""
+
+#: portalderepasse/communications/admin.py:57
+msgid "Channels"
+msgstr ""
+
+#: portalderepasse/communications/admin.py:70
+msgid "Templates"
+msgstr ""
+
+#: portalderepasse/communications/admin.py:81
+#: portalderepasse/companies/admin.py:89
+msgid "Metadata"
+msgstr ""
+
+#: portalderepasse/communications/models.py:15
+#: portalderepasse/communications/models.py:105
+#: portalderepasse/dynamic_fields/models.py:234
+#: portalderepasse/dynamic_fields/models.py:264
+#: portalderepasse/dynamic_fields/models.py:318
+#: portalderepasse/dynamic_fields/models.py:361
+#: portalderepasse/dynamic_fields/models.py:418
+#: portalderepasse/dynamic_fields/models.py:515
+#: portalderepasse/workflow/models.py:21 portalderepasse/workflow/models.py:65
+#: portalderepasse/workflow/models.py:124
+#: portalderepasse/workflow/models.py:193
+msgid "Analysis"
+msgstr "Analises"
+
+#: portalderepasse/communications/models.py:16
+#: portalderepasse/communications/models.py:106
+#: portalderepasse/dynamic_fields/models.py:235
+#: portalderepasse/dynamic_fields/models.py:265
+#: portalderepasse/dynamic_fields/models.py:319
+#: portalderepasse/dynamic_fields/models.py:362
+#: portalderepasse/dynamic_fields/models.py:419
+#: portalderepasse/dynamic_fields/models.py:516
+#: portalderepasse/workflow/models.py:22 portalderepasse/workflow/models.py:66
+#: portalderepasse/workflow/models.py:125
+#: portalderepasse/workflow/models.py:194
+msgid "Contracts"
+msgstr "Contatos"
+
+#: portalderepasse/communications/models.py:17
+#: portalderepasse/communications/models.py:107
+#: portalderepasse/dynamic_fields/models.py:233
+#: portalderepasse/dynamic_fields/models.py:263
+#: portalderepasse/dynamic_fields/models.py:317
+#: portalderepasse/dynamic_fields/models.py:360
+#: portalderepasse/dynamic_fields/models.py:417
+#: portalderepasse/dynamic_fields/models.py:514
+msgid "Customers"
+msgstr "Clientes"
+
+#: portalderepasse/communications/models.py:64
+#: portalderepasse/communications/models.py:177
+#, fuzzy
+#| msgid "Your password must contain at least one uppercase letter."
+msgid "You must select at least one recipient type."
+msgstr "Sua senha deve conter ao menos uma letra maiúscula."
+
+#: portalderepasse/communications/models.py:73
+#: portalderepasse/communications/models.py:186
+#, fuzzy
+#| msgid "Your password must contain at least one special character."
+msgid "You must support at least one communication channel."
+msgstr "Sua senha deve conter ao menos caracter especial."
+
+#: portalderepasse/communications/models.py:77
+#: portalderepasse/communications/models.py:190
+msgid "You must support notification to activate it."
+msgstr ""
+
+#: portalderepasse/communications/models.py:80
+#: portalderepasse/communications/models.py:193
+msgid "You must support email to activate it."
+msgstr ""
+
+#: portalderepasse/communications/models.py:83
+#: portalderepasse/communications/models.py:196
+msgid "You must support whatsapp to activate it."
+msgstr ""
+
+#: portalderepasse/communications/models.py:87
+#: portalderepasse/communications/models.py:200
+msgid "Email body is required when email is active."
+msgstr ""
+
+#: portalderepasse/communications/models.py:91
+#: portalderepasse/communications/models.py:204
+msgid "Whatsapp body is required when whatsapp is active."
+msgstr ""
+
+#: portalderepasse/communications/models.py:96
+#: portalderepasse/communications/models.py:209
+msgid "Notification body is required when notification is active."
+msgstr ""
+
+#: portalderepasse/communications/validators.py:18
+msgid "Communication with this name already exists."
+msgstr "Já existe notificação com esse nome."
+
+#: portalderepasse/companies/admin.py:63
+#, fuzzy
+#| msgid "Contracts"
+msgid "Contact"
+msgstr "Contatos"
+
+#: portalderepasse/companies/admin.py:74
+#, fuzzy
+#| msgid "address"
+msgid "Address"
+msgstr "endereço"
+
+#: portalderepasse/companies/api/serializers.py:342
+msgid "The full name of the company associated with the partner."
+msgstr "O nome completo da empresa associada ao parceiro."
+
+#: portalderepasse/companies/api/serializers.py:347
+msgid "The name of the user who created the partnership."
+msgstr "O nome do usuário que criou a parceria."
+
+#: portalderepasse/companies/api/serializers.py:354
+msgid ""
+"List of contact IDs for this partnership. At least one contact must be "
+"provided."
+msgstr ""
+"Lista de IDs de contato para essa parceria. Pelo menos um contato deve ser "
+"fornecido."
+
+#: portalderepasse/companies/api/serializers.py:399
+#: portalderepasse/companies/api/serializers.py:489
+msgid "At least one contact must be provided."
+msgstr "Pelo menos um contato deve ser fornecido."
+
+#: portalderepasse/companies/api/serializers.py:419
+#: portalderepasse/companies/api/serializers.py:667
+#: portalderepasse/companies/api/serializers.py:701
+msgid "The name of the user who created this contact."
+msgstr "O nome do usuário que criou esse contato."
+
+#: portalderepasse/companies/api/serializers.py:453
+msgid ""
+"List of contact objects for this partnership. At least one contact must be "
+"provided."
+msgstr ""
+"Lista de objetos de contato para essa parceria. Pelo menos um contato deve "
+"ser fornecido."
+
+#: portalderepasse/companies/api/serializers.py:506
+#: portalderepasse/companies/api/serializers.py:514
+msgid "A partner with this name already exists for this company."
+msgstr "Já existe um parceiro com esse nome para essa empresa."
+
+#: portalderepasse/companies/api/serializers.py:531
+#, fuzzy, python-brace-format
+#| msgid ""
+#| "Duplicate email found: {email}. Each contact must have a unique email."
+msgid "Duplicate email found: {email}. "
+msgstr ""
+"E-mail duplicado encontrado: {email}. Cada contato deve ter um e-mail "
+"exclusivo."
+
+#: portalderepasse/companies/api/serializers.py:544
+#, fuzzy, python-brace-format
+#| msgid ""
+#| "Duplicate contact name found: {contact_name}. Each contact must have a "
+#| "unique name for the company partner."
+msgid "Duplicate contact name found: {contact_name}. "
+msgstr ""
+"Nome de contato duplicado encontrado: {contact_name}. Cada contato deve ter "
+"um nome exclusivo para o parceiro da empresa."
+
+#: portalderepasse/companies/api/serializers.py:574
+#, python-brace-format
+msgid ""
+"Cannot remove contact '{contact_name}' as it is linked to one or more "
+"Analysis records."
+msgstr ""
+"Não é possível remover o contato ‘{contact_name}’, pois ele está vinculado a "
+"um ou mais registros de análise."
+
+#: portalderepasse/companies/api/serializers.py:662
+msgid "The name of the company partner associated with this contact."
+msgstr "O nome do parceiro da empresa associado a esse contato."
+
+#: portalderepasse/companies/api/views.py:125
+msgid "You cannot delete an invite that was finalized"
+msgstr "Você não pode deletar um convite finalizado"
+
+#: portalderepasse/companies/api/views.py:182
+msgid "Account activation Portal de Repasse."
+msgstr "Ativação de conta Portal de Repasse."
+
+#: portalderepasse/companies/api/views.py:194
+msgid "Invite already completed"
+msgstr "Convite já concluído"
+
+#: portalderepasse/companies/api/views.py:252
+msgid "Cannot complete invite"
+msgstr "Não foi possível completar o convite"
+
+#: portalderepasse/companies/models.py:29
+#: portalderepasse/companies/models.py:200
+#: portalderepasse/companies/models.py:309 portalderepasse/users/models.py:158
+#: portalderepasse/users/models.py:374
+msgid "phone"
+msgstr "celular"
+
+#: portalderepasse/companies/models.py:34
+#: portalderepasse/companies/models.py:315
+msgid "alternative phone"
+msgstr "telefone"
+
+#: portalderepasse/companies/models.py:43
+msgid "Street number"
+msgstr "Número da rua"
+
+#: portalderepasse/companies/models.py:79
+msgid "company data"
+msgstr "dados da empresa"
+
+#: portalderepasse/companies/models.py:80
+msgid "companies data"
+msgstr "dados das empresas"
+
+#: portalderepasse/companies/models.py:153
+msgid "branch"
+msgstr "filial"
+
+#: portalderepasse/companies/models.py:154
+msgid "branches"
+msgstr "filiais"
+
+#: portalderepasse/companies/models.py:171
+msgid "Designates whether user has access only owned data"
+msgstr "Designa se o usuário tem acesso apenas aos próprios dados"
+
+#: portalderepasse/companies/models.py:179
+msgid "membership"
+msgstr "membresia"
+
+#: portalderepasse/companies/models.py:180
+msgid "memberships"
+msgstr "membresias"
+
+#: portalderepasse/companies/models.py:196 portalderepasse/users/models.py:153
+#: portalderepasse/users/models.py:371
+msgid "Name of User"
+msgstr "Nome do Usuário"
+
+#: portalderepasse/companies/models.py:197
+#: portalderepasse/companies/models.py:419 portalderepasse/users/models.py:154
+#: portalderepasse/users/models.py:372
+msgid "email address"
+msgstr "endereço de e-mail"
+
+#: portalderepasse/companies/models.py:209 portalderepasse/users/models.py:214
+msgid "groups"
+msgstr "grupos"
+
+#: portalderepasse/companies/models.py:212
+msgid ""
+"The access profiles this invited user will belongs to. A user will get all "
+"permissions granted to each of their access profiles."
+msgstr ""
+"Perfis de acesso que esse usuário convidado pertencerá. O usuário possuirá "
+"todas as permissões de cada perfil de acesso que participar."
+
+#: portalderepasse/companies/models.py:219 portalderepasse/users/models.py:224
+msgid "user permissions"
+msgstr "permissões de usuário"
+
+#: portalderepasse/companies/models.py:221
+msgid "Specific permissions for this invited user."
+msgstr "Permissões específicas para esse usuário convidado."
+
+#: portalderepasse/companies/models.py:251
+msgid "company invite"
+msgstr "convite de usuário"
+
+#: portalderepasse/companies/models.py:252
+msgid "company invites"
+msgstr "convites de usuário"
+
+#: portalderepasse/companies/models.py:270
+msgid "Partner"
+msgstr "Parceiro"
+
+#: portalderepasse/companies/models.py:271
+msgid "Broker"
+msgstr "Corretor"
+
+#: portalderepasse/companies/models.py:272
+msgid "Consultancy"
+msgstr "Assessoria"
+
+#: portalderepasse/companies/models.py:278
+msgid "company"
+msgstr "empresa"
+
+#: portalderepasse/companies/models.py:279
+msgid "The company that owns this partnership."
+msgstr "A empresa que detém essa parceria."
+
+#: portalderepasse/companies/models.py:283 portalderepasse/users/models.py:54
+#: portalderepasse/users/models.py:104
+msgid "name"
+msgstr "nome"
+
+#: portalderepasse/companies/models.py:284
+msgid "The name of the partner entity or individual."
+msgstr "O nome da entidade parceira ou do indivíduo."
+
+#: portalderepasse/companies/models.py:290
+msgid "CNPJ"
+msgstr "CNPJ"
+
+#: portalderepasse/companies/models.py:291
+msgid "CNPJ of the partner entity, if applicable."
+msgstr "CNPJ da entidade parceira, se aplicável."
+
+#: portalderepasse/companies/models.py:297
+msgid "CPF"
+msgstr "CPF"
+
+#: portalderepasse/companies/models.py:298
+msgid "CPF of the partner individual, if applicable."
+msgstr "CPF da entidade parceira, se aplicável."
+
+#: portalderepasse/companies/models.py:303
+msgid "email"
+msgstr "email"
+
+#: portalderepasse/companies/models.py:304
+msgid "Email address of the partner."
+msgstr "Endereço de e-mail do parceiro."
+
+#: portalderepasse/companies/models.py:310
+msgid "Primary phone number of the partner."
+msgstr "Número de telefone principal do parceiro."
+
+#: portalderepasse/companies/models.py:316
+msgid "Alternative phone number of the partner."
+msgstr "Número de telefone alternativo do parceiro."
+
+#: portalderepasse/companies/models.py:321
+msgid "website URL"
+msgstr "URL do site"
+
+#: portalderepasse/companies/models.py:322
+msgid "Website URL of the partner, if applicable."
+msgstr "URL do site do parceiro, se aplicável."
+
+#: portalderepasse/companies/models.py:328
+msgid "address"
+msgstr "endereço"
+
+#: portalderepasse/companies/models.py:329
+msgid "Street address of the partner."
+msgstr "Endereço da rua do parceiro."
+
+#: portalderepasse/companies/models.py:335
+msgid "zipcode"
+msgstr "CEP"
+
+#: portalderepasse/companies/models.py:336
+msgid "Zipcode of the partner's address."
+msgstr "CEP do endereço do parceiro."
+
+#: portalderepasse/companies/models.py:342 portalderepasse/geo/models.py:67
+msgid "city"
+msgstr "cidade"
+
+#: portalderepasse/companies/models.py:343
+msgid "City of the partner's address."
+msgstr "Cidade do endereço do parceiro."
+
+#: portalderepasse/companies/models.py:349 portalderepasse/geo/models.py:54
+msgid "state"
+msgstr "estado"
+
+#: portalderepasse/companies/models.py:350
+msgid "State of the partner's address."
+msgstr "Estado do endereço do parceiro."
+
+#: portalderepasse/companies/models.py:356 portalderepasse/geo/models.py:22
+msgid "country"
+msgstr "país"
+
+#: portalderepasse/companies/models.py:357
+msgid "Country of the partner's address."
+msgstr "País do endereço do parceiro."
+
+#: portalderepasse/companies/models.py:362
+msgid "partnership type"
+msgstr "tipo de parceria"
+
+#: portalderepasse/companies/models.py:363
+msgid "Type of partnership (e.g., partner, broker, or consultancy)."
+msgstr "Tipo de parceria (por exemplo, parceiro, corretor ou assessoria)."
+
+#: portalderepasse/companies/models.py:367
+msgid "is active"
+msgstr "ativo"
+
+#: portalderepasse/companies/models.py:368
+msgid "Designates whether this partnership is active."
+msgstr "Designa se essa parceria está ativa."
+
+#: portalderepasse/companies/models.py:375
+msgid "User who created this partnership record."
+msgstr "Usuário que criou esse registro de parceria."
+
+#: portalderepasse/companies/models.py:389
+msgid "company partners"
+msgstr "parceiros da empresa"
+
+#: portalderepasse/companies/models.py:396
+msgid "A partner with this name already exists for the company."
+msgstr "Já existe um parceiro com esse nome para a empresa."
+
+#: portalderepasse/companies/models.py:413
+msgid "full name"
+msgstr "nome completo"
+
+#: portalderepasse/companies/models.py:414
+msgid "Full name of the contact person."
+msgstr "Nome completo da pessoa de contato."
+
+#: portalderepasse/companies/models.py:420
+msgid "Email address of the contact (optional)."
+msgstr "Endereço de e-mail do contato (opcional)."
+
+#: portalderepasse/companies/models.py:425
+msgid "phone number"
+msgstr "número de telefone"
+
+#: portalderepasse/companies/models.py:426
+msgid "Phone number of the contact (optional)."
+msgstr "Número de telefone do contato (opcional)."
+
+#: portalderepasse/companies/models.py:434
+msgid ""
+"The company partner associated with this contact. Links to a specific "
+"partner record."
+msgstr ""
+"O parceiro da empresa associado a esse contato. Vincula a um registro de "
+"parceiro específico."
+
+#: portalderepasse/companies/models.py:444
+msgid "The user who created this contact. Cannot be deleted while linked."
+msgstr ""
+"O usuário que criou esse contato. Não pode ser excluído enquanto estiver "
+"vinculado."
+
+#: portalderepasse/companies/models.py:449 portalderepasse/users/models.py:195
+msgid "active"
+msgstr "ativo"
+
+#: portalderepasse/companies/models.py:450
+msgid "Indicates whether this contact is active."
+msgstr "Designa se o usuário está ativo."
+
+#: portalderepasse/companies/models.py:456
+msgid ""
+"The timestamp when this contact was created. Automatically set by the system."
+msgstr ""
+"O carimbo de data e hora em que esse contato foi criado. Definido "
+"automaticamente pelo sistema."
+
+#: portalderepasse/companies/models.py:464
+msgid ""
+"The timestamp when this contact was last updated. Automatically updated by "
+"the system."
+msgstr ""
+"O carimbo de data e hora em que esse contato foi atualizado pela última vez. "
+"Definido automaticamente pelo sistema."
+
+#: portalderepasse/companies/models.py:471
+msgid "company partner contact"
+msgstr "contato do parceiro"
+
+#: portalderepasse/companies/models.py:472
+msgid "company partner contacts"
+msgstr "contatos do parceiro"
+
+#: portalderepasse/companies/models.py:479
+msgid "A contact with this name is already assigned to this company partner."
+msgstr "Um contato com esse nome já está atribuído a esse parceiro da empresa."
+
+#: portalderepasse/companies/validators.py:19
+msgid "Company invite with this email already exists."
+msgstr "Um convite de usuário com esse e-mail já existe."
+
+#: portalderepasse/companies/validators.py:21
+msgid "Company invite with this phone already exists."
+msgstr "Um convite de usuário com esse telefone já existe."
+
+#: portalderepasse/companies/validators.py:23
+msgid "Company invite with this CPF already exists."
+msgstr "Um convite de usuário com esse CPF já existe."
+
+#: portalderepasse/contracts/admin.py:489
+msgid "Audit Information"
+msgstr ""
+
+#: portalderepasse/contracts/api/accountabilities_serializers.py:27
+#, fuzzy
+#| msgid "Value must be an integer"
+msgid "Value cents must be positive."
+msgstr "O valor deve ser um número inteiro"
+
+#: portalderepasse/contracts/models.py:58
+#, fuzzy
+#| msgid "Dynamic fields for customer documents required for this analysis."
+msgid "Dynamic fields required for this contract."
+msgstr ""
+"Campos dinâmicos para documentos do cliente necessários para essa análise."
+
+#: portalderepasse/contracts/models.py:64
+#, fuzzy
+#| msgid "Dynamic fields for customer documents required for this analysis."
+msgid "Dynamic fields unrequired for this contract."
+msgstr ""
+"Campos dinâmicos para documentos do cliente necessários para essa análise."
+
+#: portalderepasse/contracts/models.py:79
+#: portalderepasse/contracts/models.py:80
+#: portalderepasse/contracts/models.py:295
+#: portalderepasse/contracts/models.py:367
+#: portalderepasse/contracts/models.py:437
+#: portalderepasse/contracts/models.py:577
+#: portalderepasse/contracts/models.py:666
+msgid "contract"
+msgstr "contrato"
+
+#: portalderepasse/contracts/models.py:98
+#, fuzzy
+#| msgid ""
+#| "Analysis must have a company before setting required customer dynamic "
+#| "fields."
+msgid ""
+"Contract must have a company before setting required customer dynamic fields."
+msgstr ""
+"A análise deve ter uma empresa antes de definir os campos dinâmicos "
+"obrigatórios do cliente."
+
+#: portalderepasse/contracts/models.py:119
+#, fuzzy, python-brace-format
+#| msgid ""
+#| "The following dynamic fields do not meet the requirements (must belong to "
+#| "the same company, have module='customers', and is_required=False): %s"
+msgid ""
+"The following dynamic fields do not meet the requirements (must belong to "
+"the same company, and have module equal 'customers' or 'contracts'.): "
+"{field_names}"
+msgstr ""
+"Os seguintes campos dinâmicos não atendem aos requisitos (devem pertencer à "
+"mesma empresa, ter module='customers' e is_required=False): %s"
+
+#: portalderepasse/contracts/models.py:188
+msgid "Número do contrato"
+msgstr "Número do contrato"
+
+#: portalderepasse/contracts/models.py:244
+#, fuzzy
+#| msgid "The dynamic field must belong to the customer's company."
+msgid "The dynamic field must belong to the contract's company."
+msgstr "O campo personalizado deve pertencer à empresa do cliente."
+
+#: portalderepasse/contracts/models.py:253
+#: portalderepasse/customers/models.py:129
+#, fuzzy
+#| msgid ""
+#| "Value must be one of the predefined options: {', '.join(valid_options)}"
+msgid "Value must be one of the predefined options: "
+msgstr "O valor deve ser um de {select_options}"
+
+#: portalderepasse/contracts/models.py:264
+#, fuzzy, python-brace-format
+#| msgid "Value exceeds maximum length of {self.field.max_length} characters."
+msgid "Value exceeds maximum length of {self.field.max_length} "
+msgstr ""
+"O valor excede o comprimento máximo de {self.field.max_length} caracteres."
+
+#: portalderepasse/contracts/models.py:297
+#, fuzzy
+#| msgid ""
+#| "The analysis associated with this responsibility. Links to a specific "
+#| "user record."
+msgid ""
+"The contract associated with this responsibility. Links to a specific user "
+"record."
+msgstr ""
+"A análise associada a essa responsabilidade. Vincula a um registro de "
+"usuário específico."
+
+#: portalderepasse/contracts/models.py:307
+#, fuzzy
+#| msgid ""
+#| "The user assigned as responsible for this analysis. Cannot be deleted "
+#| "while linked."
+msgid ""
+"The user assigned as responsible for this contract. Cannot be deleted while "
+"linked."
+msgstr ""
+"O usuário designado como responsável por essa análise. Não pode ser excluído "
+"enquanto estiver vinculado."
+
+#: portalderepasse/contracts/models.py:340
+#, fuzzy
+#| msgid "analysis responsibility"
+msgid "contract responsibility"
+msgstr "responsabilidade pela análise"
+
+#: portalderepasse/contracts/models.py:341
+#, fuzzy
+#| msgid "analysis responsibilities"
+msgid "contract responsibilities"
+msgstr "responsabilidades de análise"
+
+#: portalderepasse/contracts/models.py:347
+#, fuzzy
+#| msgid "This user is already assigned as a responsible for this analysis."
+msgid "This user is already assigned as a responsible for this contract."
+msgstr "Esse usuário já está atribuído como responsável por essa análise."
+
+#: portalderepasse/contracts/models.py:368
+#, fuzzy
+#| msgid "The analysis associated with this partnership."
+msgid "The contract associated with this partnership."
+msgstr "A análise associada a essa parceria."
+
+#: portalderepasse/contracts/models.py:375
+#, fuzzy
+#| msgid "The company partner assigned as responsible for this analysis."
+msgid "The company partner assigned as responsible for this contract."
+msgstr "O parceiro da empresa atribuído como responsável por essa análise."
+
+#: portalderepasse/contracts/models.py:382
+#, fuzzy
+#| msgid ""
+#| "The responsible contacts of the partner assigned as responsible for this "
+#| "analysis."
+msgid ""
+"The responsible contacts of the partner assigned as responsible for this "
+"contract."
+msgstr ""
+"Os contatos responsáveis do parceiro designado como responsável por essa "
+"análise."
+
+#: portalderepasse/contracts/models.py:407
+#, fuzzy
+#| msgid "analysis partnership"
+msgid "contract partnership"
+msgstr "parceria para análise"
+
+#: portalderepasse/contracts/models.py:408
+#, fuzzy
+#| msgid "analysis partnerships"
+msgid "contract partnerships"
+msgstr "parcerias para análise"
+
+#: portalderepasse/contracts/models.py:414
+#, fuzzy
+#| msgid "This company partner is already assigned to this analysis."
+msgid "This company partner is already assigned to this contract."
+msgstr "Esse parceiro da empresa já está atribuído a essa análise."
+
+#: portalderepasse/contracts/models.py:438
+#, fuzzy
+#| msgid "The analysis associated with this partnership."
+msgid "The contract associated with this log or note."
+msgstr "A análise associada a essa parceria."
+
+#: portalderepasse/contracts/models.py:494
+#, fuzzy
+#| msgid "contract"
+msgid "contract log"
+msgstr "contrato"
+
+#: portalderepasse/contracts/models.py:495
+#, fuzzy
+#| msgid "contract"
+msgid "contract logs"
+msgstr "contrato"
+
+#: portalderepasse/contracts/models.py:578
+#, fuzzy
+#| msgid "The analysis associated with this application."
+msgid "The contract associated with this application."
+msgstr "A análise associada a esse requerimento."
+
+#: portalderepasse/contracts/models.py:585
+#, fuzzy
+#| msgid "The customer associated with this analysis application."
+msgid "The customer associated with this contract application."
+msgstr "O cliente associado a esse requerimento de análise."
+
+#: portalderepasse/contracts/models.py:607
+#, fuzzy
+#| msgid "analysis application"
+msgid "contract application"
+msgstr "requerimento de análise"
+
+#: portalderepasse/contracts/models.py:608
+#, fuzzy
+#| msgid "analysis applications"
+msgid "contract applications"
+msgstr "requerimentos de análise"
+
+#: portalderepasse/contracts/models.py:629
+msgid "Income"
+msgstr ""
+
+#: portalderepasse/contracts/models.py:630
+msgid "Expense"
+msgstr ""
+
+#: portalderepasse/contracts/models.py:633
+#, fuzzy
+#| msgid "Customers"
+msgid "Customer"
+msgstr "Clientes"
+
+#: portalderepasse/contracts/models.py:634
+msgid "Internal Spending"
+msgstr ""
+
+#: portalderepasse/contracts/models.py:641
+msgid "The type of accountability: Input or Output."
+msgstr ""
+
+#: portalderepasse/contracts/models.py:644
+#, fuzzy
+#| msgid "Updated"
+msgid "date"
+msgstr "Atualizado"
+
+#: portalderepasse/contracts/models.py:645
+#, fuzzy
+#| msgid "The customer associated with this analysis application."
+msgid "The date associated with this accountability entry."
+msgstr "O cliente associado a esse requerimento de análise."
+
+#: portalderepasse/contracts/models.py:650
+msgid "source"
+msgstr ""
+
+#: portalderepasse/contracts/models.py:651
+msgid "The source of the accountability: Customer or Internal Spending."
+msgstr ""
+
+#: portalderepasse/contracts/models.py:655
+#, fuzzy
+#| msgid "subscription"
+msgid "description"
+msgstr "inscrição"
+
+#: portalderepasse/contracts/models.py:656
+msgid "A description of the accountability entry."
+msgstr ""
+
+#: portalderepasse/contracts/models.py:659
+msgid "value cents"
+msgstr ""
+
+#: portalderepasse/contracts/models.py:660
+msgid "The value in cents (positive integer)."
+msgstr ""
+
+#: portalderepasse/contracts/models.py:667
+#, fuzzy
+#| msgid "The customer associated with this analysis application."
+msgid "The contract associated with this accountability."
+msgstr "O cliente associado a esse requerimento de análise."
+
+#: portalderepasse/contracts/models.py:674
+#, fuzzy
+#| msgid "The user who created this application assignment."
+msgid "The user who created this accountability entry."
+msgstr "O usuário que criou essa atrbuição de requerimento."
+
+#: portalderepasse/contracts/models.py:679
+#, fuzzy
+#| msgid "The timestamp when this application was created."
+msgid "The timestamp when this accountability was created."
+msgstr "O registro de data e hora em que esse requerimento foi criado."
+
+#: portalderepasse/contracts/models.py:684
+#, fuzzy
+#| msgid "The timestamp when this application was last updated."
+msgid "The timestamp when this accountability was last updated."
+msgstr ""
+"O registro de data e hora em que o requerimento foi atualizado pela última "
+"vez."
+
+#: portalderepasse/contracts/models.py:689
+msgid "contract accountability"
+msgstr ""
+
+#: portalderepasse/contracts/models.py:690
+msgid "contract accountabilities"
+msgstr ""
+
+#: portalderepasse/customers/api/serializers.py:197
+#: portalderepasse/customers/models.py:156
+#, python-brace-format
+msgid "A customer with {field_name} '{value}' already exists."
+msgstr "Já existe um cliente com {field_name} {value}."
+
+#: portalderepasse/customers/api/serializers.py:235
+msgid "An error occurred while creating the customer."
+msgstr "Ocorreu um erro ao criar o cliente."
+
+#: portalderepasse/customers/api/views.py:76
+#, python-brace-format
+msgid "Cannot delete customer{obj_name} because it is referenced by a model."
+msgstr ""
+"Não é possível excluir o cliente{obj_name} porque ele é referenciado por um "
+"modelo."
+
+#: portalderepasse/customers/models.py:120
+msgid "The dynamic field must belong to the customer's company."
+msgstr "O campo personalizado deve pertencer à empresa do cliente."
+
+#: portalderepasse/customers/models.py:168
+msgid "Segmento do cliente"
+msgstr "Segmento do cliente"
+
+#: portalderepasse/documents/models.py:52
+#: portalderepasse/documents/models.py:53
+msgid "document"
+msgstr "documento"
+
+#: portalderepasse/dynamic_fields/api/views.py:171
+msgid "A tab with this name already exists for this company and module."
+msgstr "Uma aba com este nome já existe para esta empresa e módulo."
+
+#: portalderepasse/dynamic_fields/api/views.py:373
+msgid "A group with this name already exists for this company."
+msgstr "Um grupo com este nome já existe para esta empresa."
+
+#: portalderepasse/dynamic_fields/api/views.py:588
+msgid "A field with this name already exists for this company and module."
+msgstr "Um campo com este nome já existe para esta empresa e módulo."
+
+#: portalderepasse/dynamic_fields/models.py:495
+#: portalderepasse/dynamic_fields/models.py:628
+msgid "O módulo do campo deve corresponder ao módulo da aba."
+msgstr "O módulo do campo deve corresponder ao módulo da aba."
+
+#: portalderepasse/dynamic_fields/models.py:503
+#: portalderepasse/dynamic_fields/models.py:633
+msgid "A aba do grupo deve corresponder à aba do campo."
+msgstr "A aba do grupo deve corresponder à aba do campo."
+
+#: portalderepasse/dynamic_fields/models.py:519
+msgid "Brazilian Real"
+msgstr "Real brasileiro"
+
+#: portalderepasse/dynamic_fields/models.py:619
+msgid "Campo do tipo 'select' deve ter opções predefinidas."
+msgstr "Campo do tipo 'select' deve ter opções predefinidas."
+
+#: portalderepasse/dynamic_fields/models.py:624
+msgid "Campo do tipo 'currency' deve ter moeda associada."
+msgstr "Campo do tipo 'currency' deve ter moeda associada."
+
+#: portalderepasse/dynamic_fields/models.py:656
+msgid ""
+"Não é possível ter mais de 10 campos com 'is_list_display=True' por módulo."
+msgstr ""
+"Não é possível ter mais de 10 campos com 'is_list_display=True' por módulo."
+
+#: portalderepasse/dynamic_fields/validators.py:25
+#, python-brace-format
+msgid "Text field must be below or equal {max_length} characters"
+msgstr ""
+"O campo de texto deve ter caracteres inferiores ou iguais a {max_length}"
+
+#: portalderepasse/dynamic_fields/validators.py:31
+msgid "Value must be a valid date in YYYY-MM-DD format"
+msgstr "O valor deve ser uma data válida no formato AAAA-MM-DD"
+
+#: portalderepasse/dynamic_fields/validators.py:37
+msgid "Value must be a valid datetime in YYYY-MM-DD HH:MM:SS format"
+msgstr "O valor deve ser um datetime válido no formato AAAA-MM-DD HH:MM:SS"
+
+#: portalderepasse/dynamic_fields/validators.py:43
+msgid "Value must be a valid time in HH:MM:SS format"
+msgstr "O valor deve ser uma hora válida no formato HH:MM:SS"
+
+#: portalderepasse/dynamic_fields/validators.py:48
+#, fuzzy
+#| msgid "Value must be an integer"
+msgid "Value must be a string: 'true' or 'false'"
+msgstr "O valor deve ser um número inteiro"
+
+#: portalderepasse/dynamic_fields/validators.py:54
+msgid "Value must be a number for currency"
+msgstr "O valor deve ser um número para moeda"
+
+#: portalderepasse/dynamic_fields/validators.py:58
+msgid "Value must be a valid Brazilian CPF"
+msgstr "O valor deve ser um CPF brasileiro válido"
+
+#: portalderepasse/dynamic_fields/validators.py:62
+msgid "Value must be a valid Brazilian CNPJ"
+msgstr "O valor deve ser um CNPJ brasileiro válido"
+
+#: portalderepasse/dynamic_fields/validators.py:69
+#, python-brace-format
+msgid "Value must be one of {select_options}"
+msgstr "O valor deve ser um de {select_options}"
+
+#: portalderepasse/dynamic_fields/validators.py:75
+msgid "Value must be an integer"
+msgstr "O valor deve ser um número inteiro"
+
+#: portalderepasse/dynamic_fields/validators.py:80
+msgid "Value must be a valid phone"
+msgstr "O valor deve ser um telefone válido"
+
+#: portalderepasse/dynamic_fields/validators.py:85
+msgid "Value must be a decimal number"
+msgstr "O valor deve ser um número decimal"
+
+#: portalderepasse/geo/models.py:23
+msgid "countries"
+msgstr "países"
+
+#: portalderepasse/geo/models.py:40
+msgid "region"
+msgstr "região"
+
+#: portalderepasse/geo/models.py:41
+msgid "regions"
+msgstr "regiões"
+
+#: portalderepasse/geo/models.py:55
+msgid "states"
+msgstr "estados"
+
+#: portalderepasse/geo/models.py:68
+msgid "cities"
+msgstr "cidades"
+
+#: portalderepasse/geo/models.py:105
+msgid "location"
+msgstr "localidade"
+
+#: portalderepasse/geo/models.py:106
+msgid "locations"
+msgstr "localidades"
+
+#: portalderepasse/plans/api/serializers.py:175
+msgid "The valid until date cannot be in the past."
+msgstr "A validade do plano não pode estar no passado."
+
+#: portalderepasse/plans/api/serializers.py:234
+msgid "Suspension datetime must be in the future."
+msgstr "Data e hora para suspensão devem estar no futuro."
+
+#: portalderepasse/plans/api/views.py:118
+msgid "Subscription suspended due to new subscription activation"
+msgstr "Suspensão realizada para a ativação de uma nova inscrição"
+
+#: portalderepasse/plans/models.py:39
+msgid "plan"
+msgstr "plano"
+
+#: portalderepasse/plans/models.py:40
+msgid "plans"
+msgstr "planos"
+
+#: portalderepasse/plans/models.py:60
+msgid "plan pricing"
+msgstr "preço do plano"
+
+#: portalderepasse/plans/models.py:61
+msgid "plan pricings"
+msgstr "preços do plano"
+
+#: portalderepasse/plans/models.py:126
+msgid "subscription"
+msgstr "inscrição"
+
+#: portalderepasse/plans/models.py:127
+msgid "subscriptions"
+msgstr "inscrições"
+
+#: portalderepasse/plans/models.py:161
+msgid "Activated"
+msgstr "Ativado"
+
+#: portalderepasse/plans/models.py:162
+msgid "Renewed"
+msgstr "Renovado"
+
+#: portalderepasse/plans/models.py:163
+msgid "Finished"
+msgstr "Finalizado"
+
+#: portalderepasse/plans/models.py:164
+msgid "Suspended"
+msgstr "Suspenso"
+
+#: portalderepasse/plans/models.py:165
+msgid "Scheduled Suspend"
+msgstr "Agendado para suspensão"
+
+#: portalderepasse/plans/models.py:166
+msgid "Updated"
+msgstr "Atualizado"
+
+#: portalderepasse/plans/models.py:190
+msgid "subscription_log"
+msgstr "log de inscrição"
+
+#: portalderepasse/plans/models.py:191
+msgid "subscription_logs"
+msgstr "logs de inscrições"
+
+#: portalderepasse/plans/text_choices.py:6
+msgid "Monthly"
+msgstr "Mensal"
+
+#: portalderepasse/plans/text_choices.py:7
+msgid "Quarterly"
+msgstr "Trimestral"
+
+#: portalderepasse/plans/text_choices.py:8
+msgid "Semiannually"
+msgstr "Semestral"
+
+#: portalderepasse/plans/text_choices.py:9
+msgid "Annually"
+msgstr "Anual"
+
+#: portalderepasse/plans/validators.py:11
+msgid "Subscription is already suspended."
+msgstr "Inscrição já suspensa."
+
+#: portalderepasse/plans/validators.py:20
+msgid "Subscription already has a scheduled suspension."
+msgstr "Essa inscrição já possui um agendamento para ser suspensa."
+
+#: portalderepasse/plans/validators.py:29
+msgid "Subscription has expired."
+msgstr "Inscrição foi expirada."
+
+#: portalderepasse/plans/validators.py:45
+msgid "Reached maximum number of users for your plan."
+msgstr "O número máximo de usuários para o seu plano foi atingido."
+
+#: portalderepasse/plans/validators.py:61
+msgid "Reached maximum number of contracts for your plan."
+msgstr "O número máximo de contratos para o seu plano foi atingido."
+
+#: portalderepasse/plans/validators.py:74
+#, fuzzy
+#| msgid "Reached maximum number of users for your plan."
+msgid "Reached maximum storage usage for your plan."
+msgstr "O número máximo de usuários para o seu plano foi atingido."
+
+#: portalderepasse/templates/allauth/layouts/entrance.html:13
+#: portalderepasse/templates/base.html:84
+msgid "Sign In"
+msgstr "Entrar"
+
+#: portalderepasse/templates/base.html:69
+msgid "My Profile"
+msgstr "Meu perfil"
+
+#: portalderepasse/templates/base.html:73
+msgid "Sign Out"
+msgstr "Sair"
+
+#: portalderepasse/templates/base.html:79
+msgid "Sign Up"
+msgstr "Cadastro"
+
+#: portalderepasse/templates/emails/base.html:65
+#: portalderepasse/templates/emails/base.txt:6
+msgid "Hello!"
+msgstr "Olá!"
+
+#: portalderepasse/templates/emails/base.html:72
+#: portalderepasse/templates/emails/base.txt:11
+msgid "Thank you!"
+msgstr "Obrigado!"
+
+#: portalderepasse/templates/emails/base.html:73
+#: portalderepasse/templates/emails/base.txt:12
+msgid "Portal de Repasse Team"
+msgstr "Time Portal de Repasse"
+
+#: portalderepasse/templates/emails/company_invites/invited_user.html:9
+#: portalderepasse/templates/emails/company_invites/invited_user.txt:6
+msgid "You have been invited by"
+msgstr "Você foi convidado(a) por"
+
+#: portalderepasse/templates/emails/company_invites/invited_user.html:9
+#: portalderepasse/templates/emails/company_invites/invited_user.txt:6
+msgid "to join the Portal de Repasse system"
+msgstr "para fazer parte do sistema Portal de Repasse"
+
+#: portalderepasse/templates/emails/company_invites/invited_user.html:15
+msgid "Accept invitation"
+msgstr "Aceitar convite"
+
+#: portalderepasse/templates/emails/company_invites/invited_user.html:21
+#: portalderepasse/templates/emails/customer_portal/access_customer_portal.html:21
+#: portalderepasse/templates/emails/users/password_reset.html:24
+#: portalderepasse/templates/emails/users/registration_invite.html:24
+msgid ""
+"If you can't click on the button above, copy and paste the following URL "
+"into your browser"
+msgstr ""
+"Se você não consegue clicar no botão acima, copie e cole a URL a seguir no "
+"seu navegador"
+
+#: portalderepasse/templates/emails/company_invites/invited_user.txt:8
+msgid "Access the link below to complete your registration"
+msgstr "Acesse o link abaixo para completar o seu cadastro"
+
+#: portalderepasse/templates/emails/customer_portal/access_customer_portal.html:9
+#: portalderepasse/templates/emails/customer_portal/access_customer_portal.txt:6
+msgid ""
+"You are receiving access to our Customer Portal. Through our portal, you can "
+"attach your documentation and follow the steps of the process (contract "
+"number or analysis)."
+msgstr ""
+"Você está recebendo o seu acesso ao nosso Portal do Cliente. Através do "
+"nosso portal você poderá anexar sua documentação e acompanhar as etapas do "
+"processo (número do contrato ou análise)."
+
+#: portalderepasse/templates/emails/customer_portal/access_customer_portal.html:15
+msgid "Access Customer Portal"
+msgstr "Acessar Portal do Cliente"
+
+#: portalderepasse/templates/emails/users/password_reset.html:9
+#: portalderepasse/templates/emails/users/password_reset.txt:6
+msgid ""
+"You are receiving this email because you have requested a password reset for "
+"your Portal de Repasse account."
+msgstr ""
+"Você está recebendo este e-mail porque solicitou a redefinição da senha para "
+"sua conta do Portal de Repasse."
+
+#: portalderepasse/templates/emails/users/password_reset.html:13
+msgid ""
+"To choose a new password and complete your request, click on the button "
+"below:"
+msgstr ""
+"Para escolher uma senha nova e concluir sua solicitação, clique no botão "
+"abaixo:"
+
+#: portalderepasse/templates/emails/users/password_reset.html:18
+msgid "Reset password"
+msgstr "Redefinir senha"
+
+#: portalderepasse/templates/emails/users/password_reset.txt:7
+msgid ""
+"To choose a new password and complete your request, access the link below:"
+msgstr ""
+"Para escolher uma senha nova e concluir sua solicitação, acesse o link "
+"abaixo:"
+
+#: portalderepasse/templates/emails/users/registration_invite.html:8
+#: portalderepasse/templates/emails/users/registration_invite.txt:6
+msgid "Your access to the Portal de Repasse is now available!"
+msgstr "Seu acesso ao Portal de Repasse já está disponível!"
+
+#: portalderepasse/templates/emails/users/registration_invite.html:12
+msgid ""
+"Click on the button below to log in and take advantage of all the resources "
+"available to you."
+msgstr ""
+"Clique no botão abaixo para entrar e aproveitar todos os recursos "
+"disponíveis para você."
+
+#: portalderepasse/templates/emails/users/registration_invite.html:18
+msgid "Access portal"
+msgstr "Acessar portal"
+
+#: portalderepasse/templates/emails/users/registration_invite.txt:8
+msgid ""
+"Access link below to log in and take advantage of all the resources "
+"available to you."
+msgstr ""
+"Acesse o link abaixo para entrar e aproveitar todos os recursos disponíveis "
+"para você."
+
+#: portalderepasse/templates/emails/users/verify_email.html:9
+msgid ""
+"To check that your Portal de Repasse e-mail belongs to you, click on the "
+"button below:"
+msgstr ""
+"Para verificarmos que o seu e-mail do Portal de Repasse pertence a você "
+"mesmo, clique no botão abaixo:"
+
+#: portalderepasse/templates/emails/users/verify_email.html:15
+msgid "Confirm my email"
+msgstr "Confirmar meu email"
+
+#: portalderepasse/templates/emails/users/verify_email.html:21
+msgid ""
+"If you have any problems with your account, please don't hesitate to contact "
+"our"
+msgstr ""
+"Se você tiver qualquer problema com sua conta, por favor, não hesite em "
+"entrar em contato com nossa"
+
+#: portalderepasse/templates/emails/users/verify_email.html:22
+msgid "support team"
+msgstr "equipe de suporte"
+
+#: portalderepasse/templates/emails/users/verify_email.txt:6
+msgid ""
+"To check that your Portal de Repasse e-mail belongs to you, access the link "
+"below:"
+msgstr ""
+"Para verificarmos que o seu e-mail do Portal de Repasse pertence a você "
+"mesmo, acesse o link abaixo:"
+
+#: portalderepasse/templates/emails/users/verify_email.txt:10
+msgid ""
+"If you have any problems with your account, please don't hesitate to contact "
+"our support team."
+msgstr ""
+"Se você tiver qualquer problema com sua conta, por favor, não hesite em "
+"entrar em contato com nossa equipe de suporte."
+
+#: portalderepasse/users/admin.py:29
+msgid "Personal info"
+msgstr "Informação pessoal"
+
+#: portalderepasse/users/admin.py:33
+msgid "Permissions"
+msgstr "Permissões"
+
+#: portalderepasse/users/admin.py:46
+msgid "Verifications"
+msgstr "Verificações"
+
+#: portalderepasse/users/admin.py:65
+msgid "Important dates"
+msgstr "Datas importantes"
+
+#: portalderepasse/users/api/serializers.py:351
+msgid "The informed current password is invalid."
+msgstr "A senha atual que foi informada é inválida."
+
+#: portalderepasse/users/api/serializers.py:417
+msgid "Invalid or expired registration invite."
+msgstr "Convite de registro inválido ou expirado."
+
+#: portalderepasse/users/api/serializers.py:427
+msgid "Name is different from the registration invite"
+msgstr "Nome é diferente do que está no convite de registro"
+
+#: portalderepasse/users/api/serializers.py:439
+msgid "Email is different from the registration invite"
+msgstr "E-mail é diferente do que está no convite de registro"
+
+#: portalderepasse/users/api/serializers.py:451
+msgid "Phone is different from the registration invite"
+msgstr "Celular é diferente do que está no convite de registro"
+
+#: portalderepasse/users/api/serializers.py:481
+msgid "A company with this CNPJ already exists."
+msgstr "Uma empresa com esse CNPJ já existe."
+
+#: portalderepasse/users/api/serializers.py:486
+msgid "You must specify a company full name."
+msgstr "Você deve especificar o nome da empresa."
+
+#: portalderepasse/users/api/serializers.py:498
+msgid "Initial analysis number need to be a positive number."
+msgstr ""
+
+#: portalderepasse/users/api/serializers.py:506
+msgid "Initial contract number need to be a positive number."
+msgstr ""
+
+#: portalderepasse/users/api/views.py:112
+#: portalderepasse/users/api/views.py:166 portalderepasse/users/signals.py:46
+msgid "Email verify Portal de Repasse."
+msgstr "Verificação de e-mail Portal de Repasse."
+
+#: portalderepasse/users/api/views.py:201
+msgid "OTP code not valid or expired"
+msgstr "Código OTP inválido ou expirado"
+
+#: portalderepasse/users/api/views.py:258
+msgid "Invite expired"
+msgstr "Convite expirado"
+
+#: portalderepasse/users/api/views.py:271
+msgid "Registration invite"
+msgstr "Convite de registro"
+
+#: portalderepasse/users/api/views.py:340
+msgid "There are users linked to this access profile."
+msgstr "Existem usuários vinculados a esse perfil de acesso."
+
+#: portalderepasse/users/apps.py:19
+msgid "Users"
+msgstr "Usuários"
+
+#: portalderepasse/users/email.py:24
+msgid "Reset Portal de Repasse password."
+msgstr "Redefinir senha Portal de Repasse."
+
+#: portalderepasse/users/forms.py:27
+#: portalderepasse/users/tests/test_forms.py:40
+msgid "This email has already been taken."
+msgstr "Este e-mail de usuário já foi usado."
+
+#: portalderepasse/users/models.py:34
+msgid "permission module"
+msgstr "módulo de permissões"
+
+#: portalderepasse/users/models.py:35
+msgid "permission modules"
+msgstr "módulos de permissões"
+
+#: portalderepasse/users/models.py:58
+msgid "content type"
+msgstr "tipo do conteúdo"
+
+#: portalderepasse/users/models.py:61
+msgid "codename"
+msgstr "codenome"
+
+#: portalderepasse/users/models.py:67
+msgid "permission"
+msgstr "permissão"
+
+#: portalderepasse/users/models.py:68 portalderepasse/users/models.py:112
+msgid "permissions"
+msgstr "permissões"
+
+#: portalderepasse/users/models.py:127
+msgid "access profile"
+msgstr "perfil de acesso"
+
+#: portalderepasse/users/models.py:128
+msgid "access profiles"
+msgstr "perfis de acesso"
+
+#: portalderepasse/users/models.py:167
+msgid "Designates whether this user is a seller."
+msgstr "Designa se o usuário é vendedor."
+
+#: portalderepasse/users/models.py:182
+msgid "staff status"
+msgstr "status de staff"
+
+#: portalderepasse/users/models.py:184
+msgid "Designates whether the user can log into this admin site."
+msgstr "Designa se o usuário pode entrar no site de administração."
+
+#: portalderepasse/users/models.py:187
+msgid "superuser status"
+msgstr "status de superusuário"
+
+#: portalderepasse/users/models.py:190
+msgid ""
+"Designates that this user has all permissions without explicitly assigning "
+"them."
+msgstr ""
+"Designa se o usuário possui todas as permissões sem explicitamente vincular "
+"a ele."
+
+#: portalderepasse/users/models.py:198
+msgid ""
+"Designates whether this user should be treated as active. Unselect this "
+"instead of deleting accounts."
+msgstr ""
+"Designa se o usuário deve ser tratado como ativo. Deselecione essa opção ao "
+"invés de deletar a conta."
+
+#: portalderepasse/users/models.py:202
+msgid "date joined"
+msgstr "data de cadastro"
+
+#: portalderepasse/users/models.py:208
+msgid ""
+"Defines which language user prefer to interact with. This field store "
+"language in language code format (e.g., pt-br)"
+msgstr ""
+"Define qual a lingua que o usuário prefere interagir, Esse campo guarda a "
+"linguagem no formato de código (ex., pt-br)"
+
+#: portalderepasse/users/models.py:217
+msgid ""
+"The access profiles this user belongs to. A user will get all permissions "
+"granted to each of their access profiles."
+msgstr ""
+"Perfis de acesso que esse usuário pertence. O usuário possuirá todas as "
+"permissões de cada perfil de acesso que participar."
+
+#: portalderepasse/users/models.py:226
+msgid "Specific permissions for this user."
+msgstr "Permissões específicas para esse usuário."
+
+#: portalderepasse/users/models.py:241
+msgid "users"
+msgstr "usuários"
+
+#: portalderepasse/users/models.py:397
+msgid "Subscription valid until"
+msgstr "Inscrição valida até"
+
+#: portalderepasse/users/models.py:418
+msgid "Used to give access to registration invite"
+msgstr "Usado para dar acesso ao convite de primeiro acesso"
+
+#: portalderepasse/users/models.py:424
+msgid "Used to confirm if invitee accessed registration invite from email"
+msgstr ""
+"Usado para confirmar se o convidado acessou o convite de primeiro acesso "
+"pelo e-mail"
+
+#: portalderepasse/users/models.py:430
+msgid "Used to confirm if invitee accessed registration invite from Whatsapp"
+msgstr ""
+"Usado para confirmar se o convidado acessou o convite de primeiro acesso "
+"pelo Whatsapp"
+
+#: portalderepasse/users/models.py:441
+msgid "registration invite"
+msgstr "convite para registro"
+
+#: portalderepasse/users/models.py:442
+msgid "registration invites"
+msgstr "convites para registro"
+
+#: portalderepasse/users/tests/test_views.py:72
+#: portalderepasse/users/views.py:25
+msgid "Information successfully updated"
+msgstr "Informação atualizada com sucesso"
+
+#: portalderepasse/users/validators.py:17
+msgid "You can not add staff permissions to users or groups."
+msgstr ""
+"Você não pode adicionar permissões de staff à usuários ou perfis de acesso."
+
+#: portalderepasse/users/validators.py:24
+msgid "You can not use groups from others companies."
+msgstr "Você não pode usar grupos de outras empresas."
+
+#: portalderepasse/users/validators.py:37
+msgid "User with this email already exists."
+msgstr "Um usuário com esse e-mail já existe."
+
+#: portalderepasse/users/validators.py:39
+msgid "User with this phone already exists."
+msgstr "Um usuário com esse telefone já existe."
+
+#: portalderepasse/users/validators.py:41
+msgid "User with this CPF already exists."
+msgstr "Um usuário com esse CPF já existe."
+
+#: portalderepasse/users/validators.py:54
+msgid "Registration invite with this email already exists."
+msgstr "Um token de convite com esse e-mail já existe."
+
+#: portalderepasse/users/validators.py:56
+msgid "Registration invite with this phone already exists."
+msgstr "Um token de convite com esse telefone já existe."
+
+#: portalderepasse/users/validators.py:64
+msgid "You have already verified your email."
+msgstr "Você já verificou o seu e-mail."
+
+#: portalderepasse/users/validators.py:70
+msgid "This company already has a group with this name."
+msgstr "Essa empresa já possui um perfil de acesso com esse nome."
+
+#: portalderepasse/users/validators.py:79
+msgid "Plan pricing with this billing interval does not exist."
+msgstr "O preço desse plano para esse período não existe."
+
+#: portalderepasse/utils/password_validation.py:15
+#: portalderepasse/utils/password_validation.py:20
+msgid "Your password must contain at least one uppercase letter."
+msgstr "Sua senha deve conter ao menos uma letra maiúscula."
+
+#: portalderepasse/utils/password_validation.py:31
+#: portalderepasse/utils/password_validation.py:36
+msgid "Your password must contain at least one special character."
+msgstr "Sua senha deve conter ao menos caracter especial."
+
+#: portalderepasse/utils/password_validation.py:47
+#: portalderepasse/utils/password_validation.py:52
+msgid "Your password must contain at least one number."
+msgstr "Sua senha deve conter ao menos um número."
+
+#: portalderepasse/workflow/models.py:186
+#: portalderepasse/workflow/models.py:271
+msgid "The stage's module must match the group's module."
+msgstr "O módulo da etapa deve corresponder ao módulo do grupo."
+
+#: portalderepasse/workflow/validators.py:21
+#, python-brace-format
+msgid ""
+"The following communications do not belong to your company: "
+"{communication_names}"
+msgstr ""
+
+#: portalderepasse/workflow/validators.py:36
+#: portalderepasse/workflow/validators.py:42
+msgid "A group with this name already exists in this module."
+msgstr "Já existe um grupo com esse nome neste módulo."
+
+#: portalderepasse/workflow/validators.py:54
+#: portalderepasse/workflow/validators.py:60
+msgid "A stage with this name already exists in this module."
+msgstr "Já existe uma etapa com esse nome neste módulo."
+
+#: portalderepasse/workflow/validators.py:73
+#, python-brace-format
+msgid "The workflow stage {stage_name} do not belong to your company"
+msgstr ""
+
+#: portalderepasse/workflow/validators.py:83
+#, fuzzy, python-brace-format
+#| msgid "The stage's module must match the group's module."
+msgid "The workflow stage '{stage_name}' must belong to the '{module}' module."
+msgstr "O módulo da etapa deve corresponder ao módulo do grupo."
+
+#~ msgid "Hi!"
+#~ msgstr "Olá!"
+
+#~ msgid "contracts"
+#~ msgstr "contratos"
+
+#~ msgid "Value must be a boolean"
+#~ msgstr "O valor deve ser um booleano"
+
+#~ msgid ", "
+#~ msgstr ", "
+
+#~ msgid "Canceled"
+#~ msgstr "Cancelado"
+
+#~ msgid "CPF is different from the registration invite"
+#~ msgstr "CPF é diferente do que está no convite de registro"
+
+#~ msgid "Registration invite with this CPF already exists."
+#~ msgstr "Um token de convite com esse CPF já existe."
+
+#~ msgid "Registration invite with this CNPJ already exists."
+#~ msgstr "Um token de convite com esse CNPJ já existe."
+
+#~ msgid "Weekly"
+#~ msgstr "Semanal"
+
+#~ msgid "Yearly"
+#~ msgstr "Anual"
+
+#~ msgid "A company with both cnpj and cpf filled is not allowed."
+#~ msgstr ""
+#~ "Não é permitido que uma empresas contenha CPF e CNPJ ao mesmo tempo."
+
+#~ msgid "group"
+#~ msgstr "grupo"
+
+#~ msgid "CPF or email already exists"
+#~ msgstr "CPF ou e-mail já cadastrados"
+
+#~ msgid "Your code to email verification is:"
+#~ msgstr "Seu código para verificação de e-mail é:"
+
+#~ msgid "Account Inactive"
+#~ msgstr "Conta Inativa"
+
+#~ msgid "This account is inactive."
+#~ msgstr "Esta conta está inativa."
+
+#~ msgid "The following e-mail addresses are associated with your account:"
+#~ msgstr "Os seguintes endereços de e-mail estão associados à sua conta:"
+
+#~ msgid "Verified"
+#~ msgstr "Verificado"
+
+#~ msgid "Unverified"
+#~ msgstr "Não verificado"
+
+#~ msgid "Primary"
+#~ msgstr "Primário"
+
+#~ msgid "Make Primary"
+#~ msgstr "Tornar Primário"
+
+#~ msgid "Remove"
+#~ msgstr "Remover"
+
+#~ msgid "Warning:"
+#~ msgstr "Aviso:"
+
+#~ msgid ""
+#~ "You currently do not have any e-mail address set up. You should really "
+#~ "add an e-mail address so you can receive notifications, reset your "
+#~ "password, etc."
+#~ msgstr ""
+#~ "No momento, você não tem nenhum endereço de e-mail configurado. Você "
+#~ "realmente deve adicionar um endereço de e-mail para receber notificações, "
+#~ "redefinir sua senha etc."
+
+#~ msgid "Add E-mail Address"
+#~ msgstr "Adicionar Endereço de E-mail"
+
+#~ msgid "Add E-mail"
+#~ msgstr "Adicionar E-mail"
+
+#~ msgid "Do you really want to remove the selected e-mail address?"
+#~ msgstr "Você realmente deseja remover o endereço de e-mail selecionado?"
+
+#, python-format
+#~ msgid ""
+#~ "Please confirm that <a href=\"mailto:%(email)s\">%(email)s</a> is an e-"
+#~ "mail address for user %(user_display)s."
+#~ msgstr ""
+#~ "Confirme se <a href=\"mailto:%(email)s\">%(email)s</a> é um endereço de e-"
+#~ "mail do usuário %(user_display)s."
+
+#~ msgid "Confirm"
+#~ msgstr "Confirmar"
+
+#, python-format
+#~ msgid ""
+#~ "This e-mail confirmation link expired or is invalid. Please <a "
+#~ "href=\"%(email_url)s\">issue a new e-mail confirmation request</a>."
+#~ msgstr ""
+#~ "Este link de confirmação de e-mail expirou ou é inválido. Por favor, <a "
+#~ "href=\"%(email_url)s\">emita um novo pedido de confirmação por e-mail</a>."
+
+#~ msgid "Please sign in with one of your existing third party accounts:"
+#~ msgstr "Faça login com uma de suas contas de terceiros existentes:"
+
+#, python-format
+#~ msgid ""
+#~ "Or, <a href=\"%(signup_url)s\">sign up</a> for a %(site_name)s account "
+#~ "and sign in below:"
+#~ msgstr ""
+#~ "Ou, <a href=\"%(signup_url)s\">cadastre-se</a> para uma conta em "
+#~ "%(site_name)s e entre abaixo:"
+
+#~ msgid "or"
+#~ msgstr "ou"
+
+#, python-format
+#~ msgid ""
+#~ "If you have not created an account yet, then please <a "
+#~ "href=\"%(signup_url)s\">sign up</a> first."
+#~ msgstr ""
+#~ "Se você ainda não criou uma conta, <a href=\"%(signup_url)s\">registre-se "
+#~ "primeiro</a>."
+
+#~ msgid "Forgot Password?"
+#~ msgstr "Esqueceu sua senha?"
+
+#~ msgid "Are you sure you want to sign out?"
+#~ msgstr "Você tem certeza que deseja sair?"
+
+#~ msgid "Change Password"
+#~ msgstr "Alterar Senha"
+
+#~ msgid "Password Reset"
+#~ msgstr "Redefinição de senha"
+
+#~ msgid ""
+#~ "Forgotten your password? Enter your e-mail address below, and we'll send "
+#~ "you an e-mail allowing you to reset it."
+#~ msgstr ""
+#~ "Esqueceu sua senha? Digite seu endereço de e-mail abaixo e enviaremos um "
+#~ "e-mail permitindo que você o redefina."
+
+#~ msgid "Please contact us if you have any trouble resetting your password."
+#~ msgstr ""
+#~ "Entre em contato conosco se tiver algum problema para redefinir sua senha."
+
+#~ msgid ""
+#~ "We have sent you an e-mail. Please contact us if you do not receive it "
+#~ "within a few minutes."
+#~ msgstr ""
+#~ "Enviamos um e-mail para você. Entre em contato conosco se você não recebê-"
+#~ "lo dentro de alguns minutos."
+
+#~ msgid "Bad Token"
+#~ msgstr "Token Inválido"
+
+#, python-format
+#~ msgid ""
+#~ "The password reset link was invalid, possibly because it has already been "
+#~ "used.  Please request a <a href=\"%(passwd_reset_url)s\">new password "
+#~ "reset</a>."
+#~ msgstr ""
+#~ "O link de redefinição de senha era inválido, possivelmente porque já foi "
+#~ "usado. <a href=\"%(passwd_reset_url)s\">Solicite uma nova redefinição de "
+#~ "senha</a>."
+
+#~ msgid "change password"
+#~ msgstr "alterar senha"
+
+#~ msgid "Your password is now changed."
+#~ msgstr "Sua senha agora foi alterada."
+
+#~ msgid "Set Password"
+#~ msgstr "Definir Senha"
+
+#~ msgid "Signup"
+#~ msgstr "Cadastro"
+
+#, python-format
+#~ msgid ""
+#~ "Already have an account? Then please <a href=\"%(login_url)s\">sign in</"
+#~ "a>."
+#~ msgstr ""
+#~ "já tem uma conta? Então, por favor, faça <a href=\"%(login_url)s\">login</"
+#~ "a>."
+
+#~ msgid "Sign Up Closed"
+#~ msgstr "Inscrições encerradas"
+
+#~ msgid "We are sorry, but the sign up is currently closed."
+#~ msgstr "Lamentamos, mas as inscrições estão encerradas no momento."
+
+#~ msgid "Verify Your E-mail Address"
+#~ msgstr "Verifique seu endereço de e-mail"
+
+#~ msgid ""
+#~ "We have sent an e-mail to you for verification. Follow the link provided "
+#~ "to finalize the signup process. Please contact us if you do not receive "
+#~ "it within a few minutes."
+#~ msgstr ""
+#~ "Enviamos um e-mail para você para verificação. Siga o link fornecido para "
+#~ "finalizar o processo de inscrição. Entre em contato conosco se você não "
+#~ "recebê-lo dentro de alguns minutos."
+
+#~ msgid ""
+#~ "This part of the site requires us to verify that\n"
+#~ "you are who you claim to be. For this purpose, we require that you\n"
+#~ "verify ownership of your e-mail address. "
+#~ msgstr ""
+#~ "Esta parte do site exige que verifiquemos se você é quem afirma ser.\n"
+#~ "Para esse fim, exigimos que você verifique a propriedade\n"
+#~ "do seu endereço de e-mail."
+
+#~ msgid ""
+#~ "We have sent an e-mail to you for\n"
+#~ "verification. Please click on the link inside this e-mail. Please\n"
+#~ "contact us if you do not receive it within a few minutes."
+#~ msgstr ""
+#~ "Enviamos um e-mail para você para verificação.\n"
+#~ "Por favor, clique no link dentro deste e-mail.\n"
+#~ "Entre em contato conosco se você não recebê-lo dentro de alguns minutos."
+
+#, python-format
+#~ msgid ""
+#~ "<strong>Note:</strong> you can still <a href=\"%(email_url)s\">change "
+#~ "your e-mail address</a>."
+#~ msgstr ""
+#~ "<strong>Nota</strong>: você ainda pode <a href=\"%(email_url)s\">alterar "
+#~ "seu endereço de e-mail</a>."

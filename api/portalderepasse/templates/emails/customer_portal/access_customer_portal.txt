@@ -1,0 +1,9 @@
+{% extends "emails/base.txt" %}
+{% load i18n %}
+
+{% block content %}
+
+{% translate "You are receiving access to our Customer Portal. Through our portal, you can attach your documentation and follow the steps of the process (contract number or analysis)." %}
+{{ url }}
+
+{% endblock content %}

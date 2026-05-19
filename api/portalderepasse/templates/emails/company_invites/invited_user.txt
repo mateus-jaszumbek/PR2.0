@@ -1,0 +1,12 @@
+{% extends 'emails/base.txt' %}
+{% load i18n %}
+
+{% block content %}
+
+{% translate "You have been invited by"%} {{ invite.creator.name }} {% translate "to join the Portal de Repasse system" %}
+
+{% translate "Access the link below to complete your registration" %}
+
+{{ invite.frontend_url }}
+
+{% endblock content %}

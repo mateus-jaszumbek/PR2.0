@@ -1,0 +1,1423 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: i18next-conv\n"
+"mime-version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1)\n"
+"POT-Creation-Date: 2025-09-26T19:04:46.606Z\n"
+"PO-Revision-Date: 2025-09-26T19:04:46.607Z\n"
+
+msgid "Administrador"
+msgstr "Administrator"
+
+msgid "Usuário"
+msgstr "User"
+
+msgid "Nome/Cargo"
+msgstr "Name/Position"
+
+msgid "Deletar"
+msgstr "Delete"
+
+msgid "E-mail"
+msgstr "E-mail"
+
+msgid "Convite"
+msgstr "Invite"
+
+msgid "Editar"
+msgstr "Edit"
+
+msgid "CPF"
+msgstr "CPF"
+
+msgid "Telefone"
+msgstr "Phone"
+
+msgid "Cadastro"
+msgstr "Registration"
+
+msgid "Convidar usuário"
+msgstr "Invite user"
+
+msgid "Convites"
+msgstr "Invitations"
+
+msgid "Lista de Usuários"
+msgstr "User list"
+
+msgid "Ocorreu um erro, tente novamente mais tarde!"
+msgstr "An error occurred, try again later!"
+
+msgid "Logo do portal de repasse"
+msgstr "Portal de repasse logo"
+
+msgid "Logo pequena do portal de repasse"
+msgstr "Small logo of the portal de repasse"
+
+msgid "Fazer login"
+msgstr "Log in"
+
+msgid "Criar uma conta"
+msgstr "Create an account"
+
+msgid "E-mail ou CPF"
+msgstr "E-mail or CPF"
+
+msgid "Senha"
+msgstr "Password"
+
+msgid "Esqueci minha senha"
+msgstr "I forgot my password"
+
+msgid "Entrar"
+msgstr "Join"
+
+msgid "Você não está autorizado para fazer esse tipo de atividade."
+msgstr "You are not authorized to do this kind of activity."
+
+msgid "Configurações"
+msgstr "Settings"
+
+msgid "Usuários"
+msgstr "Users"
+
+msgid "Pessoas"
+msgstr "Peoples"
+
+msgid "Plano"
+msgstr "Plan"
+
+msgid "atualizar plano"
+msgstr "update plan"
+
+msgid "Encontre a configuração que você precisa"
+msgstr "Find the configuration you need"
+
+msgid "Configurações mais procuradas"
+msgstr "Most popular configurations"
+
+msgid "Perfis de acesso"
+msgstr "Access profiles"
+
+msgid "Atualizar plano"
+msgstr "Update plan"
+
+msgid "Pesquisar"
+msgstr "Search"
+
+msgid "Início"
+msgstr "Start"
+
+msgid "Cliente"
+msgstr "Customer"
+
+msgid "Análises"
+msgstr "Analysis"
+
+msgid "Contratos"
+msgstr "Contracts"
+
+msgid "Controle de tarefas"
+msgstr "Task control"
+
+msgid "Arquivos"
+msgstr "Archives"
+
+msgid "Ajuda"
+msgstr "Help"
+
+msgid "Mínimo 8 dígitos"
+msgstr "Minimum 8 digits"
+
+msgid "Letra maiúscula"
+msgstr "Capital letter"
+
+msgid "Número"
+msgstr "Number"
+
+msgid "Caractere especial"
+msgstr "Special character"
+
+msgid "CNPJ"
+msgstr "CNPJ"
+
+msgid "Razão social"
+msgstr "Company name"
+
+msgid "Nome fantasia"
+msgstr "Trade name"
+
+msgid "Não possuo CNPJ"
+msgstr "I don't have a CNPJ"
+
+msgid "Criar conta"
+msgstr "Create account"
+
+msgid "As senhas não coincidem!"
+msgstr "The passwords don't match!"
+
+msgid "Nome completo"
+msgstr "Full name"
+
+msgid "Celular"
+msgstr "Phone number"
+
+msgid "Endereço de e-mail"
+msgstr "E-mail address"
+
+msgid "Repetir senha"
+msgstr "Repeat password"
+
+msgid "Próximo"
+msgstr "Next"
+
+msgid "Etapa {{step}} de 2"
+msgstr "Step {{step}} of 2"
+
+msgid "Verificação"
+msgstr "Verification"
+
+msgid "Voltar para a etapa anterior"
+msgstr "Back to the previous step"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Qual o CNPJ da sua empresa?"
+msgstr "What is your company's CNPJ?"
+
+msgid "Acessar conta"
+msgstr "Access account"
+
+msgid "A senha deve ter pelo menos 8 caracteres"
+msgstr "The password must be at least 8 characters long"
+
+msgid "A senha deve ter pelo menos uma letra maiúscula"
+msgstr "The password must have at least one capital letter"
+
+msgid "A senha deve ter pelo menos um número"
+msgstr "The password must have at least one number"
+
+msgid "A senha deve ter pelo menos um caractere especial"
+msgstr "The password must have at least one special character"
+
+msgid "O nome deve ter no máximo 255 caracteres"
+msgstr "The name must have a maximum of 255 characters"
+
+msgid "O nome não pode ser vazio"
+msgstr "The name cannot be empty"
+
+msgid "O telefone informado é inválido"
+msgstr "The phone number entered is invalid"
+
+msgid "O CPF informado é inválido"
+msgstr "The CPF entered is invalid"
+
+msgid "O CNPJ não pode ser vazio"
+msgstr "The CNPJ cannot be empty"
+
+msgid "O CNPJ informado é inválido"
+msgstr "The CNPJ entered is invalid"
+
+msgid "A razão social não pode ser vazia"
+msgstr "The corporate name cannot be empty"
+
+msgid "O nome fantasia não pode ser vazio"
+msgstr "The trade name cannot be empty"
+
+msgid "Editar informações"
+msgstr "Edit information"
+
+msgid "Editar senha"
+msgstr "Edit password"
+
+msgid "Sair"
+msgstr "Sign out"
+
+msgid "Meu perfil"
+msgstr "My profile"
+
+msgid "A senha é obrigatória"
+msgstr "The password is mandatory"
+
+msgid "Deletar convite"
+msgstr "Delete invitation"
+
+msgid "Editar permissões"
+msgstr "Edit permissions"
+
+msgid "Um circulo rodando na cor azul, representando o carregamento da página"
+msgstr "A circle rotating in blue, representing the loading of the page"
+
+msgid "Dados atualizados com sucesso!"
+msgstr "Data updated successfully!"
+
+msgid "Salvar"
+msgstr "Save"
+
+msgid "Foto de perfil atualizada com sucesso"
+msgstr "Profile photo updated successfully"
+
+msgid "Verificação de celular pendente"
+msgstr "Pending phone verification"
+
+msgid "Senha alterada com sucesso!"
+msgstr "Password changed successfully!"
+
+msgid "Senha atual"
+msgstr "Current password"
+
+msgid "Nova senha"
+msgstr "New password"
+
+msgid "Repetir nova senha"
+msgstr "Repeat new password"
+
+msgid "A senha atual é obrigatória"
+msgstr "The current password is mandatory"
+
+msgid "A nova senha é obrigatória"
+msgstr "The new password is mandatory"
+
+msgid "A nova senha não pode ser igual a senha atual"
+msgstr "The new password cannot be the same as the current password"
+
+msgid "Confirmar senha"
+msgstr "Confirm password"
+
+msgid ""
+"Se houver uma conta com este e-mail, você receberá um link para redefinir "
+"sua senha."
+msgstr ""
+"If there is an account with this e-mail address, you will receive a link to "
+"reset your password."
+
+msgid "O e-mail não pode ser vazio"
+msgstr "The e-mail cannot be empty"
+
+msgid "O e-mail informado é inválido"
+msgstr "The e-mail address entered is invalid"
+
+msgid "Esqueci a senha"
+msgstr "Forgot password"
+
+msgid "Informe seu e-mail cadastrado, para receber o link de redefinição de senha"
+msgstr "Enter your registered e-mail address to receive the password reset link"
+
+msgid "Enviar"
+msgstr "Send"
+
+msgid "Redefinir senha"
+msgstr "Reset password"
+
+msgid "Perfil de acesso alterado com sucesso!"
+msgstr "Access profile changed successfully!"
+
+msgid "Lista de perfis de acesso"
+msgstr "List of access profiles"
+
+msgid "Perfil de acesso"
+msgstr "Access profile"
+
+msgid "Perfil de acesso criado com sucesso!"
+msgstr "Access profile created successfully!"
+
+msgid "Novo perfil de acesso"
+msgstr "New access profile"
+
+msgid "usuários"
+msgstr "users"
+
+msgid "Nome"
+msgstr "Name"
+
+msgid "Ativos"
+msgstr "Active"
+
+msgid "Criação"
+msgstr "Creation"
+
+msgid "Adicionar perfil"
+msgstr "Add profile"
+
+msgid "Ainda não há perfis de acesso cadastrados"
+msgstr "There are no access profiles registered yet"
+
+msgid "Convite atualizado com sucesso!"
+msgstr "Invitation updated successfully!"
+
+msgid "Tokens de cadastro"
+msgstr "Registration tokens"
+
+msgid "Pendente"
+msgstr "Pending"
+
+msgid "O token de cadastro foi criado com sucesso!"
+msgstr "The registration token was created successfully!"
+
+msgid "Novo token de cadastro"
+msgstr "New registration token"
+
+msgid "Expira em"
+msgstr "Expires at"
+
+msgid "Empresa"
+msgstr "Company"
+
+msgid "Envio convite"
+msgstr "Invitation sent"
+
+msgid "Validade plano"
+msgstr "Plan validity"
+
+msgid "Validade link"
+msgstr "Link validity"
+
+msgid "Criação empresa"
+msgstr "Company creation"
+
+msgid "CNPJ/CPF"
+msgstr "CNPJ/CPF"
+
+msgid "Último acesso"
+msgstr "Last access"
+
+msgid "Você não tem permissão para acessar essa página."
+msgstr "You do not have permission to access this page."
+
+msgid "Cadastrar novo"
+msgstr "Register new"
+
+msgid "Pendentes"
+msgstr "Pending"
+
+msgid "Tokens cadastrados"
+msgstr "Registered tokens"
+
+msgid "Plano proposta"
+msgstr "Proposed plan"
+
+msgid "Ver"
+msgstr "See"
+
+msgid "menos"
+msgstr "less"
+
+msgid "mais"
+msgstr "more"
+
+msgid "Convite enviado com sucesso!"
+msgstr "Invitation sent successfully!"
+
+msgid "Cancelar"
+msgstr "Cancel"
+
+msgid "Enviar convite"
+msgstr "Send invitation"
+
+msgid "Ainda não existem usuários cadastrados"
+msgstr "There are no registered users yet"
+
+msgid "Verificação de e-mail pendente"
+msgstr "Pending e-mail validation"
+
+msgid "Link copiado com sucesso!"
+msgstr "Link copied successfully!"
+
+msgid "Erro ao copiar o link!"
+msgstr "Error copying the link!"
+
+msgid "Link de acesso"
+msgstr "Access link"
+
+msgid "Copiar"
+msgstr "Copy"
+
+msgid "Gerar link de acesso"
+msgstr "Generate access link"
+
+msgid "Link enviado com sucesso!"
+msgstr "Link sent successfully!"
+
+msgid "Enviar link"
+msgstr "Send link"
+
+msgid "Salvar alterações"
+msgstr "Save changes"
+
+msgid "A data de expiração deve ser uma data futura"
+msgstr "The expiration date must be a future date"
+
+msgid "Confirmar"
+msgstr "Confirm"
+
+msgid "Mensal"
+msgstr "Monthly"
+
+msgid "Anual"
+msgstr "Annual"
+
+msgid "O desconto não pode ser maior que o valor do plano"
+msgstr "The discount cannot be greater than the value of the plan"
+
+msgid "Período"
+msgstr "Period"
+
+msgid "Valor do plano"
+msgstr "Plan amount"
+
+msgid "Desconto"
+msgstr "Discount"
+
+msgid "Valor total"
+msgstr "Total amount"
+
+msgid "Parcelas"
+msgstr "Installments"
+
+msgid "Valor da parcela"
+msgstr "Installment amount"
+
+msgid "Validade do plano"
+msgstr "Plan validity"
+
+msgid "Nome do usuário"
+msgstr "User name"
+
+msgid "Vincular usuário ao perfil de acesso"
+msgstr "Link user to access profile"
+
+msgid "Acesse seu e-mail"
+msgstr "Access your e-mail"
+
+msgid "Foi enviado um e-mail de verificação para"
+msgstr "A verification e-mail was sent to"
+
+msgid "Acesse sua caixa de entrada e siga as instruções para acessar sua conta."
+msgstr "Go to your inbox and follow the instructions to access your account."
+
+msgid "Formato não suportado! (São permitidos: {{types}})"
+msgstr "Format not supported! (Allowed: {{types}})"
+
+msgid "Tamanho do arquivo excede o limite permitido ({{size}}MB)"
+msgstr "File size exceeds allowed limit ({{size}}MB)"
+
+msgid "As senhas não são iguais"
+msgstr "The passwords don't match"
+
+msgid "E-mail ou CPF inválido"
+msgstr "Invalid e-mail or CPF"
+
+msgid "O plano é obrigatório"
+msgstr "The plan is mandatory"
+
+msgid "O número de parcelas é obrigatório"
+msgstr "The number of installments is mandatory"
+
+msgid "A data informada é inválida"
+msgstr "The date entered is invalid"
+
+msgid "A data de validade do plano deve ser uma data futura"
+msgstr "The expiration date of the plan must be a future date"
+
+msgid "Ainda não existem convites pendentes"
+msgstr "There are no pending invitations yet"
+
+msgid "Você não tem autorização para visualizar a lista de convites"
+msgstr "You are not authorized to view the invitation list"
+
+msgid "Você não tem autorização para visualizar a lista de usuários"
+msgstr "You are not authorized to view the list of users"
+
+msgid "Selecione pelo menos uma permissão"
+msgstr "Select at least one permission"
+
+msgid "Você não tem autorização para acessar essa página"
+msgstr "You are not authorized to access this page"
+
+msgid "Grupo excluído com sucesso!"
+msgstr "Group successfully deleted!"
+
+msgid "Você não tem autorização para editar o perfil de acesso"
+msgstr "You are not authorized to edit the access profile"
+
+msgid "Você não tem autorização para deletar o perfil de acesso"
+msgstr "You are not authorized to delete the access profile"
+
+msgid "Você não tem autorização para adicionar um perfil de acesso"
+msgstr "You are not authorized to add an access profile"
+
+msgid "Você realmente deseja excluir o perfil de acesso?"
+msgstr "Do you really want to delete the access profile?"
+
+msgid "Sim, quero excluir"
+msgstr "Yes, I want to delete"
+
+msgid "Ainda não existem tokens cadastrados"
+msgstr "There are no tokens registered yet"
+
+msgid "Você não tem permissão para acessar essa página"
+msgstr "You do not have permission to access this page"
+
+msgid "Usuário editado com sucesso!"
+msgstr "User successfully edited!"
+
+msgid "Convite excluído com sucesso!"
+msgstr "Invitation successfully deleted!"
+
+msgid "Usuário excluído com sucesso!"
+msgstr "User successfully deleted!"
+
+msgid "Você não tem permissão para editar usuários"
+msgstr "You do not have permission to edit users"
+
+msgid "Você não tem permissão para deletar convite de usuários"
+msgstr "You do not have permission to delete user invitations"
+
+msgid "Você não tem permissão para deletar usuários"
+msgstr "You do not have permission to delete users"
+
+msgid "Você não tem autorização para ver a lista de usuários e convites"
+msgstr "You are not authorized to view the list of users and invitations"
+
+msgid "Você não tem autorização para convidar usuários"
+msgstr "You are not authorized to invite users"
+
+msgid "Você realmente deseja excluir o convite a este usuário?"
+msgstr "Do you really want to delete the invitation to this user?"
+
+msgid "Você realmente deseja excluir o usuário?"
+msgstr "Do you really want to delete the user?"
+
+msgid "Você não tem autorização para copiar permissões de usuário cadastrado"
+msgstr "You are not authorized to copy permissions from a registered user"
+
+msgid "Copiar permissões de usuário cadastrado"
+msgstr "Copy permissions from a registered user"
+
+msgid "Nenhum"
+msgstr "None"
+
+msgid ""
+"O seu cadastro foi realizado com sucesso! Faça login para acessar a "
+"plataforma."
+msgstr "Your registration was successful! Log in to access the platform."
+
+msgid "E-mail validado com sucesso!"
+msgstr "E-mail successfully validated!"
+
+msgid "Contato"
+msgstr "Contact"
+
+msgid "Site"
+msgstr "Website"
+
+msgid "Endereço"
+msgstr "Address"
+
+msgid "CEP"
+msgstr "Postal Code"
+
+msgid "Logradouro"
+msgstr "Street"
+
+msgid "Bairro"
+msgstr "Neighborhood"
+
+msgid "Complemento"
+msgstr "Complement"
+
+msgid "Cidade"
+msgstr "City"
+
+msgid "Suspensão de plano"
+msgstr "Plan suspension"
+
+msgid "Motivo"
+msgstr "Reason"
+
+msgid "Dados cadastrais"
+msgstr "Registration data"
+
+msgid "Histórico"
+msgstr "History"
+
+msgid "Atualizar"
+msgstr "Update"
+
+msgid "Meu plano"
+msgstr "My plan"
+
+msgid "Valor Plano"
+msgstr "Plan value"
+
+msgid "Pagamento"
+msgstr "Payment"
+
+msgid "Clientes"
+msgstr "Customers"
+
+msgid "Editar cliente"
+msgstr "Edit customer"
+
+msgid "Novo cliente"
+msgstr "New customer"
+
+msgid "Ainda não existem campos cadastrados para a aba selecionada"
+msgstr "There are no fields registered for the selected tab yet"
+
+msgid "Ainda não existem campos cadastrados para o agrupador selecionado"
+msgstr "There are no fields registered for the selected group yet"
+
+msgid "Filtros"
+msgstr "Filters"
+
+msgid "Ainda não existem clientes cadastrados"
+msgstr "There are no customers registered yet"
+
+msgid "Você realmente deseja excluir o cliente"
+msgstr "Do you really want to delete the customer?"
+
+msgid "Campo excluído com sucesso"
+msgstr "Field successfully deleted"
+
+msgid "Agrupador excluído com sucesso"
+msgstr "Group successfully deleted"
+
+msgid "Campos personalizados"
+msgstr "Custom fields"
+
+msgid "Você realmente deseja excluir a aba"
+msgstr "Do you really want to delete the tab?"
+
+msgid "Você realmente deseja excluir o agrupador"
+msgstr "Do you really want to delete the group?"
+
+msgid "Você realmente deseja excluir o campo"
+msgstr "Do you really want to delete the field?"
+
+msgid "Dados da empresa atualizados com sucesso!"
+msgstr "Company data successfully updated!"
+
+msgid "Dados da empresa"
+msgstr "Company data"
+
+msgid "Você não tem permissão ver os dados da empresa."
+msgstr "You do not have permission to view the company data."
+
+msgid "Salvar edição"
+msgstr "Save edit"
+
+msgid "Trimestral"
+msgstr "Quarterly"
+
+msgid "Semestral"
+msgstr "Semiannually"
+
+msgid "dia"
+msgstr "day"
+
+msgid "dias"
+msgstr "days"
+
+msgid "Valor"
+msgstr "Value"
+
+msgid "Vigência"
+msgstr "Term"
+
+msgid "Dias faltantes"
+msgstr "Remaining days"
+
+msgid "Renovação automática"
+msgstr "Automatic renewal"
+
+msgid "Você não tem permissão para ver o plano da empresa."
+msgstr "You do not have permission to view the company's plan."
+
+msgid "Nenhum plano ativo no momento."
+msgstr "No active plan at the moment."
+
+msgid "Plano desconhecido"
+msgstr "Unknown plan"
+
+msgid "Ativo"
+msgstr "Active"
+
+msgid "Você não tem permissão para cancelar o plano contratado."
+msgstr "You do not have permission to cancel the contracted plan."
+
+msgid "Quero cancelar meu plano!"
+msgstr "I want to cancel my plan!"
+
+msgid "Data"
+msgstr "Date"
+
+msgid "Etapa"
+msgstr "Step"
+
+msgid "Documentação"
+msgstr "Documentation"
+
+msgid "Anexos"
+msgstr "Attachments"
+
+msgid "CEP não encontrado na base de dados"
+msgstr "Postal code not found in the database"
+
+msgid "Pessoa Física"
+msgstr "Individual"
+
+msgid "Pessoa Jurídica"
+msgstr "Legal entity"
+
+msgid "Nenhum resultado encontrado"
+msgstr "No results found"
+
+msgid "Estado"
+msgstr "State"
+
+msgid "País"
+msgstr "Country"
+
+msgid "Logo da empresa alterada com sucesso!"
+msgstr "Company logo successfully changed!"
+
+msgid "Logo empresa"
+msgstr "Company logo"
+
+msgid "Você não tem permissão para ver os dados da empresa"
+msgstr "You do not have permission to view the company data"
+
+msgid "Você não tem permissão para ver o plano contratado"
+msgstr "You do not have permission to view the contracted plan"
+
+msgid "Acaba em 1 dia"
+msgstr "Ends in 1 day"
+
+msgid "Acaba em {{days}} dias"
+msgstr "Ends in {{days}} days"
+
+msgid "A suspensão do plano foi agendada com sucesso!"
+msgstr "The plan suspension was successfully scheduled!"
+
+msgid "A suspensão deve ser uma data futura"
+msgstr "The suspension must be a future date"
+
+msgid "Este campo é obrigatório"
+msgstr "This field is required"
+
+msgid "Não foi possível carregar os dados da empresa"
+msgstr "Unable to load company data"
+
+msgid "Suspender plano"
+msgstr "Suspend plan"
+
+msgid "Não há dados para exibir"
+msgstr "No data to display"
+
+msgid "Ativado"
+msgstr "Activated"
+
+msgid "Encerrado"
+msgstr "Closed"
+
+msgid "Suspenso"
+msgstr "Suspended"
+
+msgid "Suspensão agendada"
+msgstr "Scheduled suspension"
+
+msgid "Atualizado"
+msgstr "Updated"
+
+msgid "Plano atualizado com sucesso"
+msgstr "Plan successfully updated"
+
+msgid "Não há plano ativo para exibir"
+msgstr "No active plan to display"
+
+msgid "Você não tem autorização para visualizar os usuários"
+msgstr "You are not authorized to view the users"
+
+msgid ""
+"Esperamos que tenha aproveitado sua experiência com nosso "
+"sistema!<br/>Informamos que sua assinatura do <strong>plano de "
+"teste</strong> foi <strong>finalizada</strong>."
+msgstr ""
+"We hope you enjoyed your experience with our system!<br/>We inform you that "
+"your <strong>test plan</strong> subscription has been "
+"<strong>finalized</strong>."
+
+msgid ""
+"Para continuar utilizando todos os recursos sem interrupções, fale com um "
+"de nossos especialistas e escolha um de nossos <strong>planos "
+"disponíveis</strong> e renove sua <strong>assinatura</strong> agora mesmo."
+msgstr ""
+"To continue using all features without interruptions, talk to one of our "
+"specialists and choose one of our <strong>available plans</strong> and "
+"renew your <strong>subscription</strong> now."
+
+msgid "Falar com o seu vendedor"
+msgstr "Talk to your salesperson"
+
+msgid "Olá, gostaria de saber mais sobre os planos disponíveis!"
+msgstr "Hello, I would like to know more about the available plans!"
+
+msgid "Plano teste expirou!"
+msgstr "Test plan expired!"
+
+msgid "Limpar todos"
+msgstr "Clear all"
+
+msgid "Novo campo"
+msgstr "New field"
+
+msgid "Valor inicial"
+msgstr "Initial value"
+
+msgid "Marcado por padrão"
+msgstr "Checked by default"
+
+msgid "Sim"
+msgstr "Yes"
+
+msgid "Não"
+msgstr "No"
+
+msgid ""
+"Valor definido como padrão para novos formulários, o usuário poderá editar "
+"antes de enviar o formulário."
+msgstr ""
+"Value set as default for new forms, the user can edit before submitting the "
+"form."
+
+msgid "Adicione uma opção"
+msgstr "Add an option"
+
+msgid "Adicionar"
+msgstr "Add"
+
+msgid "Selecione o tipo de campo"
+msgstr "Select the field type"
+
+msgid "Configurações do campo"
+msgstr "Field settings"
+
+msgid "Qual a largura do campo? *"
+msgstr "What is the field width? *"
+
+msgid "Qual aba pertence? *"
+msgstr "Which tab does it belong to? *"
+
+msgid "Selecione"
+msgstr "Select"
+
+msgid "Qual agrupador pertence?"
+msgstr "Which grouper is it part of?"
+
+msgid "Editar agrupador"
+msgstr "Edit Grouper"
+
+msgid "Novo agrupador"
+msgstr "New Grouper"
+
+msgid "Agrupadores atuais"
+msgstr "Current Groupers"
+
+msgid "Configurações do agrupador"
+msgstr "Grouper Settings"
+
+msgid "Posição do agrupador"
+msgstr "Grouper Position"
+
+msgid "Qual aba pertence?"
+msgstr "Which tab does it belong to?"
+
+msgid "{{name}} logo"
+msgstr "{{name}} logo"
+
+msgid "Logo portal de repasse"
+msgstr "Portal de repasse logo"
+
+msgid "Este módulo não está disponível no seu plano atual!"
+msgstr "This module is not available in your current plan!"
+
+msgid "Ocorreu um erro de conflito. Verifique os dados e tente novamente."
+msgstr "A conflict error occurred. Check the data and try again."
+
+msgid "O recurso solicitado não existe ou pode ter sido removido. "
+msgstr "The requested resource does not exist or may have been removed."
+
+msgid "O número informado é inválido"
+msgstr "The number provided is invalid"
+
+msgid "O site informado é inválido"
+msgstr "The website provided is invalid"
+
+msgid "O CEP informado é inválido"
+msgstr "The postal code provided is invalid"
+
+msgid "Nome é obrigatório"
+msgstr "Name is required"
+
+msgid "E-mail é obrigatório"
+msgstr "E-mail is required"
+
+msgid "E-mail inválido"
+msgstr "Invalid e-mail"
+
+msgid "Este campo deve conter no máximo {{max}} caracteres"
+msgstr "This field must contain a maximum of {{max}} characters"
+
+msgid "Editar análise"
+msgstr "Edit analysis"
+
+msgid "Análise atualizada com sucesso!"
+msgstr "Analysis updated successfully!"
+
+msgid "Nova análise"
+msgstr "New analysis"
+
+msgid "Você não tem autorização para criar uma nova análise"
+msgstr "You are not authorized to create a new analysis"
+
+msgid "Análise criada com sucesso!"
+msgstr "Analysis created successfully!"
+
+msgid "Você não tem autorização para adicionar uma nova análise"
+msgstr "You are not authorized to add a new analysis"
+
+msgid "Nenhuma análise foi encontrada"
+msgstr "No analysis found"
+
+msgid "Você não tem autorização para visualizar a lista de análises"
+msgstr "You are not authorized to view the list of analyses"
+
+msgid "Você não tem permissão para editar clientes"
+msgstr "You do not have permission to edit customers"
+
+msgid "Análise"
+msgstr "Analysis"
+
+msgid "Ative ao menos uma coluna para ver os dados!"
+msgstr "Activate at least one column to view the data!"
+
+msgid "Você não tem permissão para deletar clientes"
+msgstr "You do not have permission to delete customers"
+
+msgid "Cliente excluído com sucesso!"
+msgstr "Customer deleted successfully!"
+
+msgid "Você não tem autorização para visualizar a lista de clientes"
+msgstr "You are not authorized to view the list of customers"
+
+msgid "Pesquisar cliente"
+msgstr "Search for customer"
+
+msgid "Você não tem autorização para adicionar um novo cliente"
+msgstr "You are not authorized to add a new customer"
+
+msgid ""
+"Não é possível excluir agrupador, pois ele possui campos associados. "
+"Remova-os antes de excluí-lo."
+msgstr ""
+"It is not possible to delete the group because it has associated fields. "
+"Remove them before deleting it."
+
+msgid "Posição alterada com sucesso!"
+msgstr "Position changed successfully!"
+
+msgid ""
+"Não é possível excluir a aba, pois ela possui campos ou grupos associados. "
+"Remova-os antes de excluí-la."
+msgstr ""
+"It is not possible to delete the tab because it has associated fields or "
+"groups. Remove them before deleting it."
+
+msgid "Tipo de parceiros"
+msgstr "Partner type"
+
+msgid "Tipo"
+msgstr "Type"
+
+msgid "Contatos"
+msgstr "Contacts"
+
+msgid "Contato {{idx}}"
+msgstr "Contact {{idx}}"
+
+msgid "Adicionar contato"
+msgstr "Add contact"
+
+msgid "Parceiro editado com sucesso!"
+msgstr "Partner edited successfully!"
+
+msgid "Parceiros"
+msgstr "Partners"
+
+msgid "Editar parceiro"
+msgstr "Edit partner"
+
+msgid "Parceiro"
+msgstr "Partner"
+
+msgid "Parceiro criado com sucesso!"
+msgstr "Partner created successfully!"
+
+msgid "Adicionar parceiro"
+msgstr "Add partner"
+
+msgid "Corretor"
+msgstr "Broker"
+
+msgid "Vendedor externo"
+msgstr "External seller"
+
+msgid "Assessoria"
+msgstr "Consultancy"
+
+msgid ""
+"Você não tem autorização para excluir esse parceiro. Este parceiro pode "
+"estar vinculado a uma análise."
+msgstr ""
+"You are not authorized to delete this partner. This partner may be linked "
+"to an analysis."
+
+msgid "Parceiro excluído com sucesso!"
+msgstr "Partner deleted successfully!"
+
+msgid "Você não tem permissão para editar parceiros"
+msgstr "You do not have permission to edit partners"
+
+msgid "Você não tem permissão para deletar parceiros"
+msgstr "You do not have permission to delete partners"
+
+msgid "Você não tem autorização para visualizar a lista de parceiros"
+msgstr "You are not authorized to view the list of partners"
+
+msgid "Você não tem autorização para adicionar parceiros"
+msgstr "You are not authorized to add partners"
+
+msgid "Lista de Parceiros"
+msgstr "Partner list"
+
+msgid "Ainda não existem parceiros adicionados"
+msgstr "No partners have been added yet"
+
+msgid "Você realmente deseja excluir o parceiro?"
+msgstr "Do you really want to delete the partner?"
+
+msgid "Selecione um arquivo para anexar"
+msgstr "Select a file to attach"
+
+msgid "O nome é obrigatório"
+msgstr "The name is required"
+
+msgid "Anexo adicionado com sucesso"
+msgstr "Attachment added successfully!"
+
+msgid "Novo anexo"
+msgstr "New attachment"
+
+msgid "Adicionar anexo"
+msgstr "Add attachment"
+
+msgid "Outros anexos"
+msgstr "Other attachments"
+
+msgid "Data inclusão"
+msgstr "Inclusion date"
+
+msgid "Anexo"
+msgstr "Attachment"
+
+msgid "O anexo foi deletado com sucesso."
+msgstr "Attachment deleted successfully!"
+
+msgid "Ainda não existem anexos cadastrados."
+msgstr "There are no attachments registered yet."
+
+msgid "Apenas documentos estão anexados no momento."
+msgstr "Only documents are attached at the moment."
+
+msgid "Baixar todos arquivos"
+msgstr "Download all files"
+
+msgid "Pesquise por {{key}}"
+msgstr "Search for {{key}}"
+
+msgid "Indefinido(a)"
+msgstr "Undefined"
+
+msgid "Criador"
+msgstr "Creator"
+
+msgid "Progresso"
+msgstr "Progress"
+
+msgid "100%"
+msgstr "100%"
+
+msgid "Proponente"
+msgstr "Applicant"
+
+msgid "Dados do cliente"
+msgstr "Customer data"
+
+msgid "Responsáveis"
+msgstr "Responsibles"
+
+msgid "Responsável"
+msgstr "Responsible"
+
+msgid "Total venda"
+msgstr "Total sale"
+
+msgid "Total pagamento"
+msgstr "Total payment"
+
+msgid "Valor financiamento"
+msgstr "Financing amount"
+
+msgid "Valor subsídio"
+msgstr "Subsidy amount"
+
+msgid "FGTS"
+msgstr "FGTS"
+
+msgid "Entrada"
+msgstr "Down payment"
+
+msgid "Recurso próprio"
+msgstr "Own funds"
+
+msgid "Valor imóvel"
+msgstr "Property value"
+
+msgid "Valor desconto"
+msgstr "Discount value"
+
+msgid "Ainda não existem campos cadastrados para esta aba."
+msgstr "There are no fields registered for this tab yet."
+
+msgid "Ainda não existem campos cadastrados para este agrupador."
+msgstr "There are no fields registered for this group yet."
+
+msgid "Anexar"
+msgstr "Attach"
+
+msgid "Data emissão"
+msgstr "Issue date"
+
+msgid "Data validade"
+msgstr "Expiration date"
+
+msgid "Descrição"
+msgstr "Description"
+
+msgid "Obrigatório"
+msgstr "Required"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Válido até"
+msgstr "Valid until"
+
+msgid "Arquivo anexado com sucesso!"
+msgstr "File attached successfully!"
+
+msgid "Arquivo alterado com sucesso!"
+msgstr "File changed successfully!"
+
+msgid "Documentos pessoais"
+msgstr "Personal documents"
+
+msgid "Entregue"
+msgstr "Delivered"
+
+msgid "Dispensado"
+msgstr "Dismissed"
+
+msgid "Dt. inclusão"
+msgstr "Inclusion date"
+
+msgid "Categoria"
+msgstr "Category"
+
+msgid "Prazo"
+msgstr "Deadline"
+
+msgid "Você não tem permissão para editar análises"
+msgstr "You do not have permission to edit analyses"
+
+msgid "Pesquisar análise"
+msgstr "Search analysis"
+
+msgid "Colunas"
+msgstr "Columns"
+
+msgid "Campo obrigatório"
+msgstr "Required field"
+
+msgid "Existem campos sem preencher na aba(s): "
+msgstr "There are fields not filled in the tab(s): "
+
+msgid "Cliente atualizado com sucesso!"
+msgstr "Customer updated successfully!"
+
+msgid "Cliente criado com sucesso!"
+msgstr "Customer created successfully!"
+
+msgid "Análise de crédito"
+msgstr "Credit analysis"
+
+msgid "Cadastrar análise"
+msgstr "Register analysis"
+
+msgid "Cadastrar contrato"
+msgstr "Register contract"
+
+msgid "Editar campo"
+msgstr "Edit field"
+
+msgid "Erros encontrados nos campos. Corrija antes de salvar as alterações"
+msgstr "There are errors in the fields. Please correct them before saving."
+
+msgid "O documento foi atualizado com sucesso!"
+msgstr "The document was updated successfully!"
+
+msgid "Os documentos foram atualizados com sucesso!"
+msgstr "The documents were updated successfully!"
+
+msgid "Erros encontrados na(s) aba(s): {{tabs}}."
+msgstr "Errors found in the tab(s): {{tabs}}."
+
+msgid "Data inválida"
+msgstr "Invalid date"
+
+msgid "É necessário adicionar pelo menos um proponente na análise!"
+msgstr "You must add at least one applicant to the analysis!"
+
+msgid "É necessário adicionar pelo menos um usuário responsável na análise!"
+msgstr "You must add at least one responsible user to the analysis!"
+
+msgid "É necessário adicionar pelo menos um parceiro na análise!"
+msgstr "You must add at least one partner to the analysis!"
+
+msgid "É necessário adicionar pelo menos um contato responsável para cada parceiro!"
+msgstr "You must add at least one contact person for each partner!"
+
+msgid "Você não tem permissão para adicionar clientes"
+msgstr "You do not have permission to add customers"
+
+msgid "Dt. vencimento"
+msgstr "Due date"
+
+msgid "Data emissão do contrato"
+msgstr "Contract issue date"
+
+msgid "Período inicial"
+msgstr "Initial period"
+
+msgid "Período final"
+msgstr "Final period"
+
+msgid "Dados do vendedor"
+msgstr "Seller data"
+
+msgid "Empreendimento"
+msgstr "Development"
+
+msgid "Evolução das etapas"
+msgstr "Stage evolution"
+
+msgid "Datas"
+msgstr "Dates"
+
+msgid "Vendedor"
+msgstr "Seller"
+
+msgid "Saiu da etapa"
+msgstr "Left the stage"
+
+msgid "Entrou na etapa"
+msgstr "Entered the stage"
+
+msgid "Periodo inicial"
+msgstr "Initial period"
+
+msgid "Periodo final"
+msgstr "Final period"
+
+msgid "Selecione a(s) etapa(s)"
+msgstr "Select the stage(s)"
+
+msgid "Construtora"
+msgstr "Construction company"
+
+msgid "Unidade"
+msgstr "Unit"
+
+msgctxt "name}}:"
+msgid "Plano {{plan"
+msgstr "Plan {{plan_name}}:"
+
+msgctxt "one"
+msgid "{{count}}º Parceiro"
+msgstr "{{count}}st Partner"
+
+msgctxt "one"
+msgid "{{count}}º Proponente"
+msgstr "{{count}}st Applicant"
+
+msgctxt "one"
+msgid "{{count}}º Responsável"
+msgstr "{{count}}st Responsible"
+
+msgctxt "one"
+msgid "{{count}} coluna"
+msgstr "{{count}} column"
+
+msgctxt "other"
+msgid "{{count}}º Parceiro"
+msgstr "{{count}}th Partner"
+
+msgctxt "other"
+msgid "{{count}}º Proponente"
+msgstr "{{count}}th Applicant"
+
+msgctxt "other"
+msgid "{{count}}º Responsável"
+msgstr "{{count}}th Responsible"
+
+msgctxt "other"
+msgid "{{count}} coluna"
+msgstr "{{count}} columns"
+
+msgctxt "two"
+msgid "{{count}}º Parceiro"
+msgstr "{{count}}nd Partner"
+
+msgctxt "two"
+msgid "{{count}}º Proponente"
+msgstr "{{count}}nd Applicant"
+
+msgctxt "two"
+msgid "{{count}}º Responsável"
+msgstr "{{count}}nd Responsible"
+
+msgctxt "few"
+msgid "{{count}}º Parceiro"
+msgstr "{{count}}rd Partner"
+
+msgctxt "few"
+msgid "{{count}}º Proponente"
+msgstr "{{count}}rd Applicant"
+
+msgctxt "few"
+msgid "{{count}}º Responsável"
+msgstr "{{count}}rd Responsible"

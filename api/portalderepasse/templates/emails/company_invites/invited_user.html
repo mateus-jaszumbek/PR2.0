@@ -1,0 +1,25 @@
+{# djlint:off H021 #}
+{% extends "emails/base.html" %}
+
+{% load i18n %}
+
+{% block content %}
+  <tr>
+    <td style="padding: 30px 0;">
+      {% translate "You have been invited by" %} {{ invite.creator.name }} {% translate "to join the Portal de Repasse system" %}
+    </td>
+  </tr>
+  <tr>
+    <td style="text-align: center;">
+      <a href="{{ invite.frontend_url }}">
+        <button>{% translate "Accept invitation" %}</button>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td style="padding: 30px 0;">
+      {% translate "If you can't click on the button above, copy and paste the following URL into your browser" %}
+      <a href="{{ invite.frontend_url }}">{{ invite.frontend_url }}</a>
+    </td>
+  </tr>
+{% endblock content %}

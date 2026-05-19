@@ -1,0 +1,47 @@
+name: Production deploy
+
+# Enable Buildkit and let compose use it to speed up image building
+env:
+  DOCKER_BUILDKIT: 1
+  COMPOSE_DOCKER_CLI_BUILD: 1
+
+permissions:
+  id-token: write # This is required for requesting the JWT
+  contents: read  # This is required for actions/checkout
+
+on:
+  push:
+    branches: ['main']
+
+concurrency:
+  group: ${{ github.head_ref || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+
+    steps:
+      - name: Checkout Code Repository
+        uses: actions/checkout@v6
+
+      - name: Configure AWS Credentials
+        uses: aws-actions/configure-aws-credentials@v5
+        with:
+          aws-region: sa-east-1
+          role-to-assume: arn:aws:iam::728671796222:role/github-administrator
+
+      - name: Login to Amazon ECR
+        run: |
+          aws ecr get-login-password --region sa-east-1 | docker login --username AWS --password-stdin 728671796222.dkr.ecr.sa-east-1.amazonaws.com
+
+      - name: Build and push image
+        run: |
+          docker build --platform linux/amd64 -f compose/local/django/Dockerfile -t portalderepasse-production-images .
+          docker tag portalderepasse-production-images:latest 728671796222.dkr.ecr.sa-east-1.amazonaws.com/portalderepasse-production-images:latest
+          docker push 728671796222.dkr.ecr.sa-east-1.amazonaws.com/portalderepasse-production-images:latest
+
+      - name: Update ECS service
+        run: |
+          aws ecs update-service --cluster portalderepasse-DjangoECSCluster-production --service production-stack-ECSRepositoryStack-A5GRD4WMF3E0-DjangoService-7WMh2DMMMLRz --force-new-deployment

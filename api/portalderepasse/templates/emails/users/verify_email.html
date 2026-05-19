@@ -1,0 +1,25 @@
+{# djlint:off H021 #}
+{% extends 'emails/base.html' %}
+
+{% load i18n %}
+
+{% block content %}
+  <tr>
+    <td style="padding: 30px 0;">
+      {% translate "To check that your Portal de Repasse e-mail belongs to you, click on the button below:" %}
+    </td>
+  </tr>
+  <tr>
+    <td style="text-align: center;">
+      <a href="{{ frontend_url }}">
+        <button>{% translate "Confirm my email" %}</button>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td style="padding: 30px 0;">
+      {% translate "If you have any problems with your account, please don't hesitate to contact our" %}
+      <a href="mailto:suporte@01tec.com.br">{% translate "support team" %}.</a>
+    </td>
+  </tr>
+{% endblock content %}

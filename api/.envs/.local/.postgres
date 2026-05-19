@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=portalderepasse_local_postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=portalderepasse
+POSTGRES_USER=postgres
+POSTGRES_PASSWORD=JCZabRRKlfWCJ8VBjPKxP7c8XLeJiWsxyuajQvFGXjarSmJvpGMyNiBWy7nnQtQ4

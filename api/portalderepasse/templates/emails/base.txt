@@ -1,0 +1,16 @@
+{% load i18n %}
+{% now 'Y' as current_year %}
+
+[image: Portal de Repasse]
+
+{% translate "Hello!" %}
+
+{% block content %}{% endblock content %}
+
+{% block signature %}
+    {% translate "Thank you!" %}
+    {% translate "Portal de Repasse Team" %}
+{% endblock signature %}
+
+
+Copyright © {{ current_year }}

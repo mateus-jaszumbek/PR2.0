@@ -1,0 +1,47 @@
+name: Staging deploy
+
+# Enable Buildkit and let compose use it to speed up image building
+env:
+  DOCKER_BUILDKIT: 1
+  COMPOSE_DOCKER_CLI_BUILD: 1
+
+permissions:
+  id-token: write # This is required for requesting the JWT
+  contents: read  # This is required for actions/checkout
+
+on:
+  push:
+    branches: ['staging']
+
+concurrency:
+  group: ${{ github.head_ref || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+
+    steps:
+      - name: Checkout Code Repository
+        uses: actions/checkout@v6
+
+      - name: Configure AWS Credentials
+        uses: aws-actions/configure-aws-credentials@v5
+        with:
+          aws-region: us-east-1
+          role-to-assume: arn:aws:iam::339712760119:role/github-administrator
+
+      - name: Login to Amazon ECR
+        run: |
+          aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin 339712760119.dkr.ecr.us-east-1.amazonaws.com
+
+      - name: Build and push image
+        run: |
+          docker build --platform linux/amd64 -f compose/local/django/Dockerfile -t portalderepasse-staging-images .
+          docker tag portalderepasse-staging-images:latest 339712760119.dkr.ecr.us-east-1.amazonaws.com/portalderepasse-staging-images:latest
+          docker push 339712760119.dkr.ecr.us-east-1.amazonaws.com/portalderepasse-staging-images:latest
+
+      - name: Update ECS service
+        run: |
+          aws ecs update-service --cluster portalderepasse-DjangoECSCluster-staging --service staging-stack-ECSRepositoryStack-1TFW4OLLPAAOK-DjangoService-S8kMqLap40HS --force-new-deployment

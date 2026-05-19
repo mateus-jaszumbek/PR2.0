@@ -1,0 +1,36 @@
+volumes:
+  portalderepasse_production_postgres_data: {}
+  portalderepasse_production_postgres_data_backups: {}
+
+
+services:
+  django:
+    build:
+      context: .
+      dockerfile: ./compose/production/django/Dockerfile
+    image: portalderepasse_production_django
+    container_name: portalderepasse_production_django
+    depends_on:
+      - postgres
+    volumes:
+      - .:/app:z
+    env_file:
+      - ./.envs/.production/.django
+      - ./.envs/.production/.postgres
+    ports:
+      - '8000:8000'
+    command: /start
+
+  postgres:
+    build:
+      context: .
+      dockerfile: ./compose/local/postgres/Dockerfile
+    image: portalderepasse_production_postgres
+    container_name: portalderepasse_production_postgres
+    volumes:
+      - portalderepasse_production_postgres_data:/var/lib/postgresql/data
+      - portalderepasse_production_postgres_data_backups:/backups
+    env_file:
+      - ./.envs/.production/.postgres
+    ports:
+      - '5432:5432'
