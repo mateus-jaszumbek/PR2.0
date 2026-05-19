@@ -27,6 +27,10 @@ class ContractFilter(filters.FilterSet):
     company_partner__contact = filters.NumberFilter(
         field_name="partnerships__responsible_contacts__id",
     )
+    company_partner__name = filters.CharFilter(
+        field_name="partnerships__company_partner__name",
+        lookup_expr="icontains",
+    )
 
     customer = filters.NumberFilter(field_name="customers__id")
     customer__name = filters.CharFilter(method="filter_customer__name")

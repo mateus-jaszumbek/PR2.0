@@ -125,6 +125,7 @@ export const ROUTES = {
     company_data: '/configuracoes/dados-da-empresa',
     my_plan: '/configuracoes/meu-plano',
   },
+  reports: '/relatorios',
   help: '/ajuda',
 } as const;
 

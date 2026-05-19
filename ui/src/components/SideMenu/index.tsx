@@ -20,6 +20,7 @@ import {
   InsertDriveFileOutlined,
   PeopleAltOutlined,
   SettingsOutlined,
+  SummarizeOutlined,
 } from '@mui/icons-material';
 import {
   Box,
@@ -41,6 +42,7 @@ const MenuOptions = {
   CUSTOMERS: ROUTES.customers.index,
   ANALYSIS: ROUTES.analysis.index,
   CONTRACTS: ROUTES.contracts.index,
+  REPORTS: ROUTES.reports,
   SETTINGS: ROUTES.settings.index,
   HELP: ROUTES.help,
 } as const;
@@ -215,6 +217,14 @@ export const SideMenu = ({ children }: SideMenuProps) => {
                   MenuOptions.CONTRACTS,
                   'contract',
                 )}
+              />
+
+              <MenuItem
+                href={MenuOptions.REPORTS}
+                Icon={SummarizeOutlined}
+                text={t('Relatórios')}
+                selected={selectedItem === MenuOptions.REPORTS}
+                onClick={makeHandleSelectOption(MenuOptions.REPORTS)}
               />
             </Box>
             <Box>
