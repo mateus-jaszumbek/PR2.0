@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\mateu\\\\Downloads\\\\PR2.0\" -Directory)",
+      "Bash(Select-Object Name)",
+      "Bash(awk '{print $NF}')",
+      "Bash(yarn add *)",
+      "Bash(npx tsc *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}
